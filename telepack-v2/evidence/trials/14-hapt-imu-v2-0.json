@@ -1,0 +1,79 @@
+{
+  "trace": "hapt-imu",
+  "codec": "v2",
+  "repeat": 0,
+  "utc": "2026-12-14T18:57:51.338326+00:00",
+  "raw_bytes": 53893056,
+  "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "archive": "hapt-imu-v2-0.tpk",
+  "bytes": 47045304,
+  "sha256": "66166c2ae47b85a0116795a49c115cf68eb1c9c6d77638c2b920e5b6fab699cb",
+  "layout": {
+    "rows": 1122772,
+    "data_frames": 4386,
+    "headers": 280750,
+    "channel:type:mode": {
+      "0:3:5": {
+        "blocks": 4386,
+        "bytes": 7375005
+      },
+      "1:3:5": {
+        "blocks": 4386,
+        "bytes": 7622903
+      },
+      "2:3:5": {
+        "blocks": 4386,
+        "bytes": 7662107
+      },
+      "3:3:5": {
+        "blocks": 4385,
+        "bytes": 8039821
+      },
+      "4:3:5": {
+        "blocks": 4383,
+        "bytes": 8048342
+      },
+      "5:3:5": {
+        "blocks": 4386,
+        "bytes": 8008184
+      },
+      "4:3:0": {
+        "blocks": 3,
+        "bytes": 6144
+      },
+      "3:3:0": {
+        "blocks": 1,
+        "bytes": 2048
+      }
+    }
+  },
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "dddddd",
+      "hapt-imu.raw",
+      "hapt-imu-v2-0.tpk",
+      "256"
+    ],
+    "seconds": 0.14631979999830946,
+    "peak_bytes": 6733824,
+    "stdout": "",
+    "stderr": "telepack: rows=1122772 frames=4386 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "hapt-imu-v2-0.tpk",
+      "hapt-imu-v2-0.restored"
+    ],
+    "seconds": 0.1703096999990521,
+    "peak_bytes": 6557696,
+    "stdout": "",
+    "stderr": "telepack: rows=1122772 frames=4386\r\n",
+    "returncode": 0
+  }
+}

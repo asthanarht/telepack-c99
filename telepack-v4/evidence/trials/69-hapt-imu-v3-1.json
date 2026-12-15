@@ -1,0 +1,64 @@
+{
+  "trace": "hapt-imu",
+  "codec": "v3",
+  "repeat": 1,
+  "archive": "hapt-imu-v3-1.tpk",
+  "raw_bytes": 53893056,
+  "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "dddddd",
+      "hapt-imu.raw",
+      "hapt-imu-v3-1.tpk",
+      "256"
+    ],
+    "seconds": 0.4592054999957327,
+    "peak_bytes": 6561792,
+    "stdout": "",
+    "stderr": "telepack: rows=1122772 frames=4386 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "hapt-imu-v3-1.tpk",
+      "hapt-imu-v3-1.restored"
+    ],
+    "seconds": 0.19148180000775028,
+    "peak_bytes": 6553600,
+    "stdout": "",
+    "stderr": "telepack: rows=1122772 frames=4386\r\n",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T21:05:10.955851+00:00",
+  "archive_bytes": 31894930,
+  "archive_sha256": "27ae04436c8470aaf9319a9f59d7ccf6d345129fb32dd0d6b235735b1de443c4",
+  "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "layout": {
+    "rows": 1122772,
+    "frames": 4386,
+    "keyframes": 4386,
+    "headers": 280750,
+    "exceptions": 0,
+    "modes": {
+      "6": {
+        "blocks": 25690,
+        "values": 6576376,
+        "payload": 30529054
+      },
+      "5": {
+        "blocks": 626,
+        "values": 160256,
+        "payload": 1085126
+      }
+    }
+  },
+  "decoded_by_v4": {
+    "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+    "archive_sha256": "27ae04436c8470aaf9319a9f59d7ccf6d345129fb32dd0d6b235735b1de443c4",
+    "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32"
+  }
+}

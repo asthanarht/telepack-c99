@@ -1,0 +1,44 @@
+{
+  "trace": "bursty-counters",
+  "codec": "zstd",
+  "repeat": 0,
+  "utc": "2026-12-14T16:42:55.220389+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "archive_bytes": 11975913,
+  "archive_sha256": "5511fe5483b84f3bbe6ab861c2b1d8cbc092e770cf7a0d44157fda253421bda7",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "encode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      ".\\data\\heldout\\bursty-counters.raw",
+      "-o",
+      ".\\archives\\bursty-counters-zstd-0.zst"
+    ],
+    "seconds": 22.57964009999705,
+    "peak_bytes": 100814848,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-d",
+      ".\\archives\\bursty-counters-zstd-0.zst",
+      "-o",
+      ".\\archives\\bursty-counters-zstd-0.restored"
+    ],
+    "seconds": 0.15452240000013262,
+    "peak_bytes": 16433152,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

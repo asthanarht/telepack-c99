@@ -1,0 +1,99 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "v2",
+  "repeat": 2,
+  "utc": "2026-12-14T18:57:49.265440+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "archive": "imu-high-noise-v2-2.tpk",
+  "bytes": 28618613,
+  "sha256": "057e7b09b56f3ff558ed8400097b3c725f9e5a7c7e2263b51d609b9cd350313d",
+  "layout": {
+    "rows": 1000000,
+    "data_frames": 3907,
+    "headers": 343868,
+    "channel:type:mode": {
+      "0:1:4": {
+        "blocks": 2990,
+        "bytes": 52046
+      },
+      "1:4:0": {
+        "blocks": 3907,
+        "bytes": 4000000
+      },
+      "2:4:0": {
+        "blocks": 3907,
+        "bytes": 4000000
+      },
+      "3:4:0": {
+        "blocks": 3907,
+        "bytes": 4000000
+      },
+      "4:4:0": {
+        "blocks": 3907,
+        "bytes": 4000000
+      },
+      "5:4:0": {
+        "blocks": 3907,
+        "bytes": 4000000
+      },
+      "6:4:0": {
+        "blocks": 3907,
+        "bytes": 4000000
+      },
+      "7:3:5": {
+        "blocks": 3907,
+        "bytes": 1532597
+      },
+      "8:3:5": {
+        "blocks": 3907,
+        "bytes": 1141497
+      },
+      "9:4:5": {
+        "blocks": 3907,
+        "bytes": 1061373
+      },
+      "10:2:1": {
+        "blocks": 3907,
+        "bytes": 437506
+      },
+      "11:5:2": {
+        "blocks": 3907,
+        "bytes": 3907
+      },
+      "0:1:1": {
+        "blocks": 917,
+        "bytes": 45819
+      }
+    }
+  },
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      "imu-high-noise.raw",
+      "imu-high-noise-v2-2.tpk",
+      "256"
+    ],
+    "seconds": 0.13065259999711998,
+    "peak_bytes": 6561792,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "imu-high-noise-v2-2.tpk",
+      "imu-high-noise-v2-2.restored"
+    ],
+    "seconds": 0.12043560000893194,
+    "peak_bytes": 6561792,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0
+  }
+}

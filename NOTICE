@@ -1,0 +1,16 @@
+telepack-c99
+Copyright 2026 telepack-c99 contributors.
+
+Original code and documentation are licensed under the Apache License 2.0.
+Downloaded compilers and third-party baseline implementations are excluded
+from this license grant and retain their upstream licenses.
+
+This project uses established compression ideas, including delta-of-delta
+timestamps and Gorilla-style previous-value XOR windows (Pelkonen et al.,
+2015), grouped delta bit-packing, CRC32, and Chimp/Chimp128-style rounded
+leading-zero codes with XOR against the best of recent values (Liakos et al.,
+2022), used by the TPK3 mode-6 16-entry recent-value cache.
+TPK4 decimal scaling with raw exceptions is inspired by Afroozeh, Kuffo and Boncz,
+ALP: Adaptive Lossless floating-Point Compression (SIGMOD 2024).
+The integer delta codec and wire representation are not the ALP format.
+No upstream Gorilla or Chimp source code was copied into this implementation.

@@ -1,0 +1,25 @@
+{
+  "doi": "https://doi.org/10.24432/C5TW22",
+  "license": "CC BY 4.0",
+  "attribution": "O. Banos, R. Garcia, A. Saez (2014), MHEALTH, UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/static/public/319/mhealth+dataset.zip",
+  "source_sha256": "16ad0ce709f3f00df18f348610d15bce0884b79e2143f57f446493673f02b8e0",
+  "sample_rate_Hz": 50,
+  "conversion": "Subjects 1..10 in numeric order; each log line's 23 decimal sensor fields parsed with Python float() to little-endian binary64, then the activity label as little-endian int64. No resampling or added fields.",
+  "rows_by_subject": [
+    161280,
+    130561,
+    122112,
+    116736,
+    119808,
+    98304,
+    104448,
+    129024,
+    135168,
+    98304
+  ],
+  "rows": 1215745,
+  "schema": "dddddddddddddddddddddddi",
+  "bytes": 233423040,
+  "sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5"
+}

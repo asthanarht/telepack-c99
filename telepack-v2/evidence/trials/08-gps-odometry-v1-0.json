@@ -1,0 +1,96 @@
+{
+  "trace": "gps-odometry",
+  "codec": "v1",
+  "repeat": 0,
+  "utc": "2026-12-14T18:56:16.007946+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "restored_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "archive": "gps-odometry-v1-0.tpk",
+  "bytes": 18861414,
+  "sha256": "832012b05fdb0fcb0752af719a4233be24e0dd62950639b53645de36d9f828a8",
+  "layout": {
+    "rows": 1000000,
+    "data_frames": 3907,
+    "headers": 343868,
+    "channel:type:mode": {
+      "0:1:1": {
+        "blocks": 3907,
+        "bytes": 189447
+      },
+      "1:4:1": {
+        "blocks": 3907,
+        "bytes": 2412184
+      },
+      "2:4:1": {
+        "blocks": 3907,
+        "bytes": 2409735
+      },
+      "3:4:1": {
+        "blocks": 3907,
+        "bytes": 2410352
+      },
+      "4:4:1": {
+        "blocks": 3907,
+        "bytes": 2413392
+      },
+      "5:4:1": {
+        "blocks": 3907,
+        "bytes": 2411128
+      },
+      "6:4:1": {
+        "blocks": 3907,
+        "bytes": 2410583
+      },
+      "7:3:1": {
+        "blocks": 3907,
+        "bytes": 1784940
+      },
+      "8:3:1": {
+        "blocks": 3907,
+        "bytes": 1370436
+      },
+      "9:4:1": {
+        "blocks": 3907,
+        "bytes": 142843
+      },
+      "10:2:1": {
+        "blocks": 3907,
+        "bytes": 437506
+      },
+      "11:5:1": {
+        "blocks": 3907,
+        "bytes": 125000
+      }
+    }
+  },
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      "gps-odometry.raw",
+      "gps-odometry-v1-0.tpk",
+      "256"
+    ],
+    "seconds": 0.4069515000010142,
+    "peak_bytes": 6545408,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "gps-odometry-v1-0.tpk",
+      "gps-odometry-v1-0.restored"
+    ],
+    "seconds": 0.42802880000090227,
+    "peak_bytes": 6545408,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0
+  },
+  "v2_decodes_legacy": true
+}

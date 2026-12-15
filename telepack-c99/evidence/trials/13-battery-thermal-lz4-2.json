@@ -1,0 +1,41 @@
+{
+  "trace": "battery-thermal",
+  "codec": "lz4",
+  "repeat": 2,
+  "utc": "2026-12-14T16:40:57.689859+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "d56837cd6c0f8ee43f7a86512519c4544218582ab3a9fef473df4563e8f1a6f9",
+  "archive_bytes": 6082441,
+  "archive_sha256": "de69e5c794f62ca386ac6b2cf3937e03a603e9bd8678af660916cc1e9fb7fa4c",
+  "restored_sha256": "d56837cd6c0f8ee43f7a86512519c4544218582ab3a9fef473df4563e8f1a6f9",
+  "encode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      ".\\data\\heldout\\battery-thermal.raw",
+      ".\\archives\\battery-thermal-lz4-2.lz4"
+    ],
+    "seconds": 0.13336330000311136,
+    "peak_bytes": 13025280,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-d",
+      ".\\archives\\battery-thermal-lz4-2.lz4",
+      ".\\archives\\battery-thermal-lz4-2.restored"
+    ],
+    "seconds": 0.1587434000102803,
+    "peak_bytes": 27619328,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

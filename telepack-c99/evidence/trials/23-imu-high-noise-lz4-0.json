@@ -1,0 +1,41 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "lz4",
+  "repeat": 0,
+  "utc": "2026-12-14T16:42:10.556261+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "archive_bytes": 47065674,
+  "archive_sha256": "e0fe235fe0f093f2335286177be15aec50b19de8068d8d14b841a4ddd0004889",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "encode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      ".\\data\\heldout\\imu-high-noise.raw",
+      ".\\archives\\imu-high-noise-lz4-0.lz4"
+    ],
+    "seconds": 0.2907656999886967,
+    "peak_bytes": 15843328,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-d",
+      ".\\archives\\imu-high-noise-lz4-0.lz4",
+      ".\\archives\\imu-high-noise-lz4-0.restored"
+    ],
+    "seconds": 0.22822579999046866,
+    "peak_bytes": 38830080,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

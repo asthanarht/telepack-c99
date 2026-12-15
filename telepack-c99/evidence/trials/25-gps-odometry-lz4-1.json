@@ -1,0 +1,41 @@
+{
+  "trace": "gps-odometry",
+  "codec": "lz4",
+  "repeat": 1,
+  "utc": "2026-12-14T16:42:30.268504+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "archive_bytes": 42201279,
+  "archive_sha256": "4735596c8df657934b7af223e3c606d8494d4f82ed96259382c7a9e6d6cce53b",
+  "restored_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "encode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      ".\\data\\heldout\\gps-odometry.raw",
+      ".\\archives\\gps-odometry-lz4-1.lz4"
+    ],
+    "seconds": 0.2345208999904571,
+    "peak_bytes": 15519744,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-d",
+      ".\\archives\\gps-odometry-lz4-1.lz4",
+      ".\\archives\\gps-odometry-lz4-1.restored"
+    ],
+    "seconds": 0.19599530000414234,
+    "peak_bytes": 38494208,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

@@ -1,0 +1,98 @@
+{
+  "test-telepack": "PASS checks=417768 encoder_bytes=41568 decoder_bytes=37472",
+  "test-telepack-x64": "PASS checks=417768 encoder_bytes=41568 decoder_bytes=37472",
+  "test-telepack-ubsan": "PASS checks=417768 encoder_bytes=41568 decoder_bytes=37472",
+  "example": {
+    "raw_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811",
+    "archive_sha256": "5db83b022775cf98a53fc49dcb908adeda19a704c2e388af67bb800201e70451",
+    "bytes": 177117,
+    "cross_architecture": true,
+    "v1_decode": true,
+    "layout": {
+      "rows": 10000,
+      "data_frames": 40,
+      "headers": 3572,
+      "channel:type:mode": {
+        "0:1:4": {
+          "blocks": 30,
+          "bytes": 510
+        },
+        "1:4:5": {
+          "blocks": 40,
+          "bytes": 23466
+        },
+        "2:4:5": {
+          "blocks": 40,
+          "bytes": 23371
+        },
+        "3:4:5": {
+          "blocks": 40,
+          "bytes": 23525
+        },
+        "4:4:5": {
+          "blocks": 40,
+          "bytes": 23571
+        },
+        "5:4:5": {
+          "blocks": 40,
+          "bytes": 23540
+        },
+        "6:4:5": {
+          "blocks": 40,
+          "bytes": 23564
+        },
+        "7:3:5": {
+          "blocks": 40,
+          "bytes": 15332
+        },
+        "8:3:5": {
+          "blocks": 40,
+          "bytes": 11464
+        },
+        "9:4:1": {
+          "blocks": 3,
+          "bytes": 131
+        },
+        "10:2:1": {
+          "blocks": 40,
+          "bytes": 4383
+        },
+        "11:5:2": {
+          "blocks": 40,
+          "bytes": 40
+        },
+        "9:4:2": {
+          "blocks": 37,
+          "bytes": 148
+        },
+        "0:1:1": {
+          "blocks": 10,
+          "bytes": 500
+        }
+      }
+    }
+  },
+  "invalid-0": "telepack: truncated frame",
+  "invalid-1": "telepack: truncated stream or missing end frame",
+  "invalid-2": "telepack: bytes after end frame or read error",
+  "invalid-3": "telepack: malformed frame",
+  "invalid-4": "telepack: CRC32 mismatch",
+  "training": {
+    "raw_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395",
+    "archive_bytes": 2312148,
+    "archive_sha256": "1ffa8b3368ae05eedc7883226c06bf5d1f80b793079588018dc0e3511ae3c656"
+  },
+  "sources": {
+    "telepack.c": "f318f1aa3ab4aa1e814d267eb9698389b2f77035e45efaddb759ffad2bf3b3b4",
+    "telepack.h": "dfe5cf1435f658dde1fc6f30377efcfbe07ff80cf36efe4c41349bccaca56d98",
+    "bench_telepack.c": "ced86cfeffbb9b785561e909bc7117e2b5ec9bcc64fa2be623c6a85ef608879f",
+    "test_telepack.c": "ed57aaa6f3e5a34da7af2d1c2bdedcbcc1b4eb354a32e51a817b7bd61dca190d",
+    "profile_stages.c": "5fdef70ed8da88d543185b5feaf93848deae73f2e333a53ce3aeb50c5a5efb1c",
+    "build.py": "b9034f321f17e7bf7360f552cedca6c17e3b041232c1ca6dafdd0d68907d3d3d",
+    "experiment.py": "2202320bf118ed7148b1fcdfd49599c33abb745bee45ae83cada9b1cff659628",
+    "prepare_hapt.py": "ab85a5c7b871accd1fe0dbfe56195fae57d797a07aacca472ae2017a27f8d850",
+    "protocol.json": "79d27c8cabed626d97d87e10d4aeb92cb933441f3c1e2d4fd524243e011a2afb",
+    "SPEC.md": "4d8bf039114fd5e8a19f0f8dae1328ddbfd571bafb036ead764685c41ade1b4c"
+  },
+  "binary": "bc78ea545c3f917dcf7de4118d64d1f08c5fbd55ab493f288c23b89833b3f0ba"
+}

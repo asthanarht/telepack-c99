@@ -1,0 +1,90 @@
+{
+  "tests": {
+    "test-telepack.exe": "PASS checks=542570 encoder_bytes=57952 decoder_bytes=53864",
+    "test-telepack-x64.exe": "PASS checks=542570 encoder_bytes=57952 decoder_bytes=53864",
+    "test-telepack-ubsan.exe": "PASS checks=542570 encoder_bytes=57952 decoder_bytes=53864"
+  },
+  "legacy": {
+    "v1": {
+      "raw_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811",
+      "archive_sha256": "27af2af004dd359d2489c5aafa1ffa45ecd506ff23a40771cf5d2cbcf62db73a",
+      "restored_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811"
+    },
+    "v2": {
+      "raw_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811",
+      "archive_sha256": "5db83b022775cf98a53fc49dcb908adeda19a704c2e388af67bb800201e70451",
+      "restored_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811"
+    }
+  },
+  "portable": {
+    "training": {
+      "raw_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395",
+      "archive_sha256": "ba8726a88cd21c75a9f9d216678d335c7b2ab7c0e90268c534e89d909098743f",
+      "restored_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395",
+      "layout": {
+        "rows": 131072,
+        "frames": 512,
+        "keyframes": 32,
+        "headers": 45108,
+        "exceptions": 28,
+        "modes": {
+          "4": {
+            "blocks": 391,
+            "values": 100096,
+            "payload": 6743
+          },
+          "5": {
+            "blocks": 4096,
+            "values": 1048576,
+            "payload": 2192992
+          },
+          "1": {
+            "blocks": 638,
+            "values": 163328,
+            "payload": 63614
+          },
+          "2": {
+            "blocks": 991,
+            "values": 253696,
+            "payload": 2428
+          },
+          "7": {
+            "blocks": 28,
+            "values": 7168,
+            "payload": 644
+          }
+        }
+      }
+    },
+    "edges": {
+      "raw_sha256": "4da6ebba1d709bd19ee98c387356cfab4433885ca7fa6eb1a03293a59ecf9238",
+      "archive_sha256": "490d5ba683b5fc3f97530cb88226e940b51aa6a7c407dbb2768fb07aa616565a",
+      "restored_sha256": "4da6ebba1d709bd19ee98c387356cfab4433885ca7fa6eb1a03293a59ecf9238",
+      "layout": {
+        "rows": 1024,
+        "frames": 4,
+        "keyframes": 1,
+        "headers": 234,
+        "exceptions": 24,
+        "modes": {
+          "7": {
+            "blocks": 8,
+            "values": 2048,
+            "payload": 760
+          }
+        }
+      }
+    }
+  },
+  "sources": {
+    "telepack.c": "1534a83df2ac62044b32510df0a44f38e2f17e973dcc06fdbead6337a1760202",
+    "telepack.h": "4f0276773392419f679aef2d0e159a9a3e10954b964e4e5c38c396eaa4001140",
+    "test_telepack.c": "4f40f05b84c47f255ba31df217c07d43b6f2274c901cfca46cb6f4b0355ab22f",
+    "bench_telepack.c": "ced86cfeffbb9b785561e909bc7117e2b5ec9bcc64fa2be623c6a85ef608879f",
+    "build.py": "660af26764b69ddf4b0597047519cb96d7c1a20271fd7084f06503395fb69b83",
+    "experiment.py": "e694cf7d00e8181e6ecacc1824c8cb7b49fc051f14700c5ba6d8bbb969bff1a5",
+    "prepare_mhealth.py": "7502897328fba969901e5468a21cb561de3bd1724864b4d2e0c66bab64601c53",
+    "protocol.json": "7ab266f22bd5c5f93e72738bf5174805280b63763238fb611502c001a287dd35",
+    "SPEC.md": "b0a109829fc8e601b7397154b6c2b2e8262c823cd26604684783068913220332"
+  }
+}

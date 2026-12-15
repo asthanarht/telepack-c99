@@ -1,0 +1,44 @@
+{
+  "trace": "gps-odometry",
+  "codec": "zstd",
+  "repeat": 2,
+  "utc": "2026-12-14T16:42:02.901198+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "archive_bytes": 27050103,
+  "archive_sha256": "29b8a7f180ed736a4688ab56ffa978d35628087a0fab39a1a68ec80ab7339a90",
+  "restored_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "encode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      ".\\data\\heldout\\gps-odometry.raw",
+      "-o",
+      ".\\archives\\gps-odometry-zstd-2.zst"
+    ],
+    "seconds": 31.718284100003075,
+    "peak_bytes": 100921344,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-d",
+      ".\\archives\\gps-odometry-zstd-2.zst",
+      "-o",
+      ".\\archives\\gps-odometry-zstd-2.restored"
+    ],
+    "seconds": 0.2546262000105344,
+    "peak_bytes": 16437248,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

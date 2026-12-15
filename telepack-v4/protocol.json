@@ -1,0 +1,14 @@
+{
+  "purpose": "Local TPK4 regression experiment, not an unseen or independently preregistered test. Both UCI datasets and all synthetic inputs have been measured before. The MHEALTH result seen previously used TPK3 revision 0; use a fresh corrected revision 1 comparison instead.",
+  "traces": ["imu-high-noise", "gps-odometry", "battery-thermal", "bursty-counters", "hapt-imu", "mhealth"],
+  "codecs": ["v3", "v4", "lz4", "zstd"],
+  "training": "Synthetic training profile only for speed development. No post-freeze parameter changes. Use every sample and every trial.",
+  "settings": "Probe 8 samples with powers 0..9; at most floor(rows/8) exceptions. 2048 direct-mapped slots partitioned across channels. Key interval 16. Reference mode selection per SPEC.md.",
+  "rows": 256,
+  "repeats": 3,
+  "seed": 271828,
+  "cpu": 0,
+  "measurement": "Fresh ARM64 native processes pinned immediately after launch, sequential shuffled trials. Complete archive bytes incl. framing, EOS and CRC. Decimal uncompressed MB divided by median wall seconds per direction, including launch and file I/O. Peak = maximum child peak working set in KiB. No cache flush or frequency lock. SHA-256 verification excluded from timing.",
+  "goals": "Score >=400 MB/s median encode per trace, report misses. Full byte and SHA-256 match after each decode, consistent repeated archive hashes. Verify legacy v1, v2 and both v3 revisions. No claim of universal size improvement.",
+  "mhealth_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5"
+}

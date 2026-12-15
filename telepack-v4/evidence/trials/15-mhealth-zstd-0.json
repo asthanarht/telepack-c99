@@ -1,0 +1,47 @@
+{
+  "trace": "mhealth",
+  "codec": "zstd",
+  "repeat": 0,
+  "archive": "mhealth-zstd-0.zst",
+  "raw_bytes": 233423040,
+  "raw_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5",
+  "encode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      "mhealth.raw",
+      "-o",
+      "mhealth-zstd-0.zst"
+    ],
+    "seconds": 196.8888803000009,
+    "peak_bytes": 100958208,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-d",
+      "mhealth-zstd-0.zst",
+      "-o",
+      "mhealth-zstd-0.restored"
+    ],
+    "seconds": 1.0073957999993581,
+    "peak_bytes": 16379904,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T20:46:40.264050+00:00",
+  "archive_bytes": 70630939,
+  "archive_sha256": "96ee88e87131f0c6f2b421c61d422da2912f3769dbcc44822e07711d59b091e5",
+  "restored_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5",
+  "layout": {
+    "content_checksum": true
+  }
+}

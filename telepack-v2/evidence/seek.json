@@ -1,0 +1,363 @@
+{
+  "note": "Exploratory, post-freeze. Warm OS cache; no cache flush. Timed random fseek, read, decoder initialization, CRC, frame decode, row iteration and packing; excludes index construction and source-byte check. Median of three run-level percentiles.",
+  "commands": [
+    [
+      "zig.exe",
+      "cc",
+      "-O3",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-I",
+      "..\\telepack-c99",
+      "seek_probe.c",
+      "..\\telepack-c99\\telepack.c",
+      "-o",
+      "build\\seek-v1.exe"
+    ],
+    [
+      "zig.exe",
+      "cc",
+      "-O3",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-DTP_BATCH",
+      "-I",
+      ".",
+      "seek_probe.c",
+      "telepack.c",
+      "-o",
+      "build\\seek-v2.exe"
+    ]
+  ],
+  "source_sha256": "d2605a5af85bd100d2e44818133b27aa55047be81b77345a0a7569601c211522",
+  "trials": [
+    {
+      "trace": "battery-thermal",
+      "codec": "v2",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 11.1,
+      "p95_us": 23.5
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "v1",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 66.7,
+      "p95_us": 106.1
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "v1",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 48.0,
+      "p95_us": 77.4
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "v2",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 17.9,
+      "p95_us": 32.2
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "v1",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 33.1,
+      "p95_us": 60.3
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "v2",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 24.3,
+      "p95_us": 38.0
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "v1",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 64.0,
+      "p95_us": 103.5
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "v2",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 13.1,
+      "p95_us": 29.6
+    },
+    {
+      "trace": "hapt-imu",
+      "codec": "v2",
+      "repeat": 2,
+      "queries": 4386,
+      "rows": 1122772,
+      "median_us": 30.5,
+      "p95_us": 53.2
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "v2",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 22.0,
+      "p95_us": 35.6
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "v2",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 15.5,
+      "p95_us": 33.1
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "v1",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 46.3,
+      "p95_us": 90.3
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "v1",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 66.6,
+      "p95_us": 105.0
+    },
+    {
+      "trace": "hapt-imu",
+      "codec": "v1",
+      "repeat": 0,
+      "queries": 4386,
+      "rows": 1122772,
+      "median_us": 63.4,
+      "p95_us": 112.6
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "v2",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 22.2,
+      "p95_us": 36.6
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "v1",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 33.8,
+      "p95_us": 38.7
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "v1",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 47.3,
+      "p95_us": 105.8
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "v2",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 11.3,
+      "p95_us": 23.2
+    },
+    {
+      "trace": "hapt-imu",
+      "codec": "v2",
+      "repeat": 1,
+      "queries": 4386,
+      "rows": 1122772,
+      "median_us": 27.5,
+      "p95_us": 54.9
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "v2",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 18.7,
+      "p95_us": 32.5
+    },
+    {
+      "trace": "hapt-imu",
+      "codec": "v1",
+      "repeat": 1,
+      "queries": 4386,
+      "rows": 1122772,
+      "median_us": 63.0,
+      "p95_us": 113.2
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "v1",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 45.5,
+      "p95_us": 67.0
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "v2",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 24.6,
+      "p95_us": 39.1
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "v2",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 24.5,
+      "p95_us": 43.0
+    },
+    {
+      "trace": "hapt-imu",
+      "codec": "v1",
+      "repeat": 2,
+      "queries": 4386,
+      "rows": 1122772,
+      "median_us": 66.5,
+      "p95_us": 95.3
+    },
+    {
+      "trace": "hapt-imu",
+      "codec": "v2",
+      "repeat": 0,
+      "queries": 4386,
+      "rows": 1122772,
+      "median_us": 17.5,
+      "p95_us": 55.4
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "v1",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 24.7,
+      "p95_us": 46.0
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "v1",
+      "repeat": 0,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 24.7,
+      "p95_us": 47.9
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "v2",
+      "repeat": 2,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 5.9,
+      "p95_us": 11.8
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "v1",
+      "repeat": 1,
+      "queries": 3907,
+      "rows": 1000000,
+      "median_us": 16.9,
+      "p95_us": 19.3
+    }
+  ],
+  "summary": {
+    "imu-high-noise": {
+      "v1": {
+        "median_us": 46.3,
+        "p95_us": 77.4
+      },
+      "v2": {
+        "median_us": 22.0,
+        "p95_us": 35.6
+      }
+    },
+    "gps-odometry": {
+      "v1": {
+        "median_us": 66.6,
+        "p95_us": 105.0
+      },
+      "v2": {
+        "median_us": 24.5,
+        "p95_us": 39.1
+      }
+    },
+    "battery-thermal": {
+      "v1": {
+        "median_us": 33.1,
+        "p95_us": 38.7
+      },
+      "v2": {
+        "median_us": 11.1,
+        "p95_us": 23.2
+      }
+    },
+    "bursty-counters": {
+      "v1": {
+        "median_us": 24.7,
+        "p95_us": 47.9
+      },
+      "v2": {
+        "median_us": 17.9,
+        "p95_us": 32.5
+      }
+    },
+    "hapt-imu": {
+      "v1": {
+        "median_us": 63.4,
+        "p95_us": 112.6
+      },
+      "v2": {
+        "median_us": 27.5,
+        "p95_us": 54.9
+      }
+    }
+  }
+}

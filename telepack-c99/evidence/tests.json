@@ -1,0 +1,288 @@
+{
+  "utc": "2026-12-14T16:35:52.743536+00:00",
+  "commands": [
+    {
+      "command": [
+        ".\\build\\test-telepack.exe"
+      ],
+      "returncode": 0,
+      "stdout": "PASS checks=399314 encoder_bytes=37472 decoder_bytes=37472\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\build\\test-telepack-ubsan.exe"
+      ],
+      "returncode": 0,
+      "stdout": "PASS checks=399314 encoder_bytes=37472 decoder_bytes=37472\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\build\\test-telepack-x64.exe"
+      ],
+      "returncode": 0,
+      "stdout": "PASS checks=399314 encoder_bytes=37472 decoder_bytes=37472\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "generate",
+        "0",
+        "10000",
+        "15937",
+        ".\\build\\tp-tests-6_6oc04s\\edge.raw"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "generator: profile=0 rows=10000 seed=15937 row_bytes=61\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "encode",
+        "Tffffffddfib",
+        ".\\build\\tp-tests-6_6oc04s\\edge.raw",
+        ".\\build\\tp-tests-6_6oc04s\\edge.tpk",
+        "256"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "telepack: rows=10000 frames=40 row_capacity=256\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\edge.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\edge.restored"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "telepack: rows=10000 frames=40\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack-x64.exe",
+        "generate",
+        "0",
+        "10000",
+        "15937",
+        ".\\build\\tp-tests-6_6oc04s\\x64.raw"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "generator: profile=0 rows=10000 seed=15937 row_bytes=61\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack-x64.exe",
+        "encode",
+        "Tffffffddfib",
+        ".\\build\\tp-tests-6_6oc04s\\edge.raw",
+        ".\\build\\tp-tests-6_6oc04s\\x64.tpk",
+        "256"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "telepack: rows=10000 frames=40 row_capacity=256\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack-x64.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\edge.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\x64.restored"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "telepack: rows=10000 frames=40\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\truncated.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\truncated.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: truncated frame\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\missing-end.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\missing-end.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: truncated stream or missing end frame\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\trailing.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\trailing.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: bytes after end frame or read error\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\bad-crc.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\bad-crc.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: CRC32 mismatch\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\reordered.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\reordered.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: timestamp or stream sequence violation\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\reuse-before-window.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\reuse-before-window.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: malformed frame\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\invalid-window.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\invalid-window.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: malformed frame\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\int-width-65.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\int-width-65.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: malformed frame\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "decode",
+        ".\\build\\tp-tests-6_6oc04s\\nonshortest-ts-bucket.tpk",
+        ".\\build\\tp-tests-6_6oc04s\\nonshortest-ts-bucket.out"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: malformed frame\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "encode",
+        "Tffffffddfib",
+        ".\\build\\tp-tests-6_6oc04s\\edge.raw",
+        ".\\build\\tp-tests-6_6oc04s\\edge.tpk",
+        "256"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "new output: File exists\n"
+    },
+    {
+      "command": [
+        ".\\build\\telepack.exe",
+        "encode",
+        "Tffffffddfib",
+        ".\\build\\tp-tests-6_6oc04s\\incomplete.raw",
+        ".\\build\\tp-tests-6_6oc04s\\incomplete.tpk",
+        "256"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "telepack: input ends inside a packed row\n"
+    },
+    {
+      "command": [
+        ".\\build\\lz4.exe",
+        "-q",
+        "-1",
+        "--content-size",
+        ".\\build\\tp-tests-6_6oc04s\\edge.raw",
+        ".\\build\\tp-tests-6_6oc04s\\smoke.lz4"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\build\\lz4.exe",
+        "-q",
+        "-d",
+        ".\\build\\tp-tests-6_6oc04s\\smoke.lz4",
+        ".\\build\\tp-tests-6_6oc04s\\lz4.raw"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\build\\zstd.exe",
+        "-q",
+        "-19",
+        "--single-thread",
+        "--check",
+        ".\\build\\tp-tests-6_6oc04s\\edge.raw",
+        "-o",
+        ".\\build\\tp-tests-6_6oc04s\\smoke.zst"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\build\\zstd.exe",
+        "-q",
+        "-d",
+        ".\\build\\tp-tests-6_6oc04s\\smoke.zst",
+        "-o",
+        ".\\build\\tp-tests-6_6oc04s\\zstd.raw"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "raw_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811",
+  "tpk_sha256": "27af2af004dd359d2489c5aafa1ffa45ecd506ff23a40771cf5d2cbcf62db73a",
+  "raw_bytes": 610000,
+  "tpk_bytes": 198724,
+  "frame_crc_independent_check": 41,
+  "cross_architecture": true,
+  "passed": true
+}

@@ -1,0 +1,40 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "telepack",
+  "repeat": 2,
+  "utc": "2026-12-14T16:42:09.108245+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "archive_bytes": 29486812,
+  "archive_sha256": "72238ae85d692b5bc6afcfea0d0157082f1784a1b107782aebc67a02ab076af3",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "encode": {
+    "command": [
+      ".\\build\\telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      ".\\data\\heldout\\imu-high-noise.raw",
+      ".\\archives\\imu-high-noise-telepack-2.tpk",
+      "256"
+    ],
+    "seconds": 0.29098100001283456,
+    "peak_bytes": 6553600,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\telepack.exe",
+      "decode",
+      ".\\archives\\imu-high-noise-telepack-2.tpk",
+      ".\\archives\\imu-high-noise-telepack-2.restored"
+    ],
+    "seconds": 0.17375279999396298,
+    "peak_bytes": 6545408,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

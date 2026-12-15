@@ -1,0 +1,222 @@
+[
+  {
+    "path": "archives\\battery-thermal-zstd-0.zst",
+    "bytes": 2334522,
+    "sha256": "f8c68f6bc660a40b234ec2e6c7c307e915ed058f1aed0393ab5c957c6e11fee5"
+  },
+  {
+    "path": "archives\\battery-thermal-telepack-0.tpk",
+    "bytes": 2038577,
+    "sha256": "2e01f5ff6a25da52d87aeee5bb7648b4664c6daeb97dd8927f82fff86e6aa10e"
+  },
+  {
+    "path": "archives\\gps-odometry-zstd-0.zst",
+    "bytes": 27050103,
+    "sha256": "29b8a7f180ed736a4688ab56ffa978d35628087a0fab39a1a68ec80ab7339a90"
+  },
+  {
+    "path": "archives\\gps-odometry-zstd-1.zst",
+    "bytes": 27050103,
+    "sha256": "29b8a7f180ed736a4688ab56ffa978d35628087a0fab39a1a68ec80ab7339a90"
+  },
+  {
+    "path": "archives\\battery-thermal-zstd-1.zst",
+    "bytes": 2334522,
+    "sha256": "f8c68f6bc660a40b234ec2e6c7c307e915ed058f1aed0393ab5c957c6e11fee5"
+  },
+  {
+    "path": "archives\\battery-thermal-telepack-1.tpk",
+    "bytes": 2038577,
+    "sha256": "2e01f5ff6a25da52d87aeee5bb7648b4664c6daeb97dd8927f82fff86e6aa10e"
+  },
+  {
+    "path": "archives\\imu-high-noise-telepack-1.tpk",
+    "bytes": 29486812,
+    "sha256": "72238ae85d692b5bc6afcfea0d0157082f1784a1b107782aebc67a02ab076af3"
+  },
+  {
+    "path": "archives\\bursty-counters-telepack-0.tpk",
+    "bytes": 14110391,
+    "sha256": "9f7f8c97f9ff400b1dc51532a6e41ae051b419ba75456817f49ca4333cdc3ae4"
+  },
+  {
+    "path": "archives\\imu-high-noise-zstd-0.zst",
+    "bytes": 33314301,
+    "sha256": "92e79eb8de52aeb4df2bc8ecc000ece3e45a16182d5afb68a57a103c6984ab5a"
+  },
+  {
+    "path": "archives\\battery-thermal-telepack-2.tpk",
+    "bytes": 2038577,
+    "sha256": "2e01f5ff6a25da52d87aeee5bb7648b4664c6daeb97dd8927f82fff86e6aa10e"
+  },
+  {
+    "path": "archives\\bursty-counters-lz4-1.lz4",
+    "bytes": 22287570,
+    "sha256": "1b2af6e77d687b1be7b24c3a5dc5f068d74a1b54b98bf82ba38bf56290fd33b8"
+  },
+  {
+    "path": "archives\\imu-high-noise-lz4-1.lz4",
+    "bytes": 47065674,
+    "sha256": "e0fe235fe0f093f2335286177be15aec50b19de8068d8d14b841a4ddd0004889"
+  },
+  {
+    "path": "archives\\gps-odometry-lz4-0.lz4",
+    "bytes": 42201279,
+    "sha256": "4735596c8df657934b7af223e3c606d8494d4f82ed96259382c7a9e6d6cce53b"
+  },
+  {
+    "path": "archives\\battery-thermal-lz4-2.lz4",
+    "bytes": 6082441,
+    "sha256": "de69e5c794f62ca386ac6b2cf3937e03a603e9bd8678af660916cc1e9fb7fa4c"
+  },
+  {
+    "path": "archives\\imu-high-noise-zstd-2.zst",
+    "bytes": 33314301,
+    "sha256": "92e79eb8de52aeb4df2bc8ecc000ece3e45a16182d5afb68a57a103c6984ab5a"
+  },
+  {
+    "path": "archives\\imu-high-noise-lz4-2.lz4",
+    "bytes": 47065674,
+    "sha256": "e0fe235fe0f093f2335286177be15aec50b19de8068d8d14b841a4ddd0004889"
+  },
+  {
+    "path": "archives\\gps-odometry-telepack-1.tpk",
+    "bytes": 18861414,
+    "sha256": "832012b05fdb0fcb0752af719a4233be24e0dd62950639b53645de36d9f828a8"
+  },
+  {
+    "path": "archives\\gps-odometry-lz4-2.lz4",
+    "bytes": 42201279,
+    "sha256": "4735596c8df657934b7af223e3c606d8494d4f82ed96259382c7a9e6d6cce53b"
+  },
+  {
+    "path": "archives\\gps-odometry-zstd-2.zst",
+    "bytes": 27050103,
+    "sha256": "29b8a7f180ed736a4688ab56ffa978d35628087a0fab39a1a68ec80ab7339a90"
+  },
+  {
+    "path": "archives\\bursty-counters-lz4-2.lz4",
+    "bytes": 22287570,
+    "sha256": "1b2af6e77d687b1be7b24c3a5dc5f068d74a1b54b98bf82ba38bf56290fd33b8"
+  },
+  {
+    "path": "archives\\bursty-counters-telepack-1.tpk",
+    "bytes": 14110391,
+    "sha256": "9f7f8c97f9ff400b1dc51532a6e41ae051b419ba75456817f49ca4333cdc3ae4"
+  },
+  {
+    "path": "archives\\imu-high-noise-telepack-0.tpk",
+    "bytes": 29486812,
+    "sha256": "72238ae85d692b5bc6afcfea0d0157082f1784a1b107782aebc67a02ab076af3"
+  },
+  {
+    "path": "archives\\imu-high-noise-telepack-2.tpk",
+    "bytes": 29486812,
+    "sha256": "72238ae85d692b5bc6afcfea0d0157082f1784a1b107782aebc67a02ab076af3"
+  },
+  {
+    "path": "archives\\imu-high-noise-lz4-0.lz4",
+    "bytes": 47065674,
+    "sha256": "e0fe235fe0f093f2335286177be15aec50b19de8068d8d14b841a4ddd0004889"
+  },
+  {
+    "path": "archives\\battery-thermal-zstd-2.zst",
+    "bytes": 2334522,
+    "sha256": "f8c68f6bc660a40b234ec2e6c7c307e915ed058f1aed0393ab5c957c6e11fee5"
+  },
+  {
+    "path": "archives\\gps-odometry-lz4-1.lz4",
+    "bytes": 42201279,
+    "sha256": "4735596c8df657934b7af223e3c606d8494d4f82ed96259382c7a9e6d6cce53b"
+  },
+  {
+    "path": "archives\\bursty-counters-telepack-2.tpk",
+    "bytes": 14110391,
+    "sha256": "9f7f8c97f9ff400b1dc51532a6e41ae051b419ba75456817f49ca4333cdc3ae4"
+  },
+  {
+    "path": "archives\\bursty-counters-zstd-0.zst",
+    "bytes": 11975913,
+    "sha256": "5511fe5483b84f3bbe6ab861c2b1d8cbc092e770cf7a0d44157fda253421bda7"
+  },
+  {
+    "path": "archives\\bursty-counters-zstd-2.zst",
+    "bytes": 11975913,
+    "sha256": "5511fe5483b84f3bbe6ab861c2b1d8cbc092e770cf7a0d44157fda253421bda7"
+  },
+  {
+    "path": "archives\\gps-odometry-telepack-0.tpk",
+    "bytes": 18861414,
+    "sha256": "832012b05fdb0fcb0752af719a4233be24e0dd62950639b53645de36d9f828a8"
+  },
+  {
+    "path": "archives\\gps-odometry-telepack-2.tpk",
+    "bytes": 18861414,
+    "sha256": "832012b05fdb0fcb0752af719a4233be24e0dd62950639b53645de36d9f828a8"
+  },
+  {
+    "path": "archives\\battery-thermal-lz4-1.lz4",
+    "bytes": 6082441,
+    "sha256": "de69e5c794f62ca386ac6b2cf3937e03a603e9bd8678af660916cc1e9fb7fa4c"
+  },
+  {
+    "path": "archives\\battery-thermal-lz4-0.lz4",
+    "bytes": 6082441,
+    "sha256": "de69e5c794f62ca386ac6b2cf3937e03a603e9bd8678af660916cc1e9fb7fa4c"
+  },
+  {
+    "path": "archives\\bursty-counters-zstd-1.zst",
+    "bytes": 11975913,
+    "sha256": "5511fe5483b84f3bbe6ab861c2b1d8cbc092e770cf7a0d44157fda253421bda7"
+  },
+  {
+    "path": "archives\\imu-high-noise-zstd-1.zst",
+    "bytes": 33314301,
+    "sha256": "92e79eb8de52aeb4df2bc8ecc000ece3e45a16182d5afb68a57a103c6984ab5a"
+  },
+  {
+    "path": "archives\\bursty-counters-lz4-0.lz4",
+    "bytes": 22287570,
+    "sha256": "1b2af6e77d687b1be7b24c3a5dc5f068d74a1b54b98bf82ba38bf56290fd33b8"
+  },
+  {
+    "path": "data\\heldout\\battery-thermal.raw",
+    "bytes": 61000000,
+    "sha256": "d56837cd6c0f8ee43f7a86512519c4544218582ab3a9fef473df4563e8f1a6f9"
+  },
+  {
+    "path": "data\\heldout\\bursty-counters.raw",
+    "bytes": 61000000,
+    "sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f"
+  },
+  {
+    "path": "data\\heldout\\gps-odometry.raw",
+    "bytes": 61000000,
+    "sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076"
+  },
+  {
+    "path": "data\\heldout\\imu-high-noise.raw",
+    "bytes": 61000000,
+    "sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f"
+  },
+  {
+    "path": "data\\training\\rows-128.tpk",
+    "bytes": 2668267,
+    "sha256": "cd5af6b950e79ee8679f2e603f029e85f06dbda97bc3782086a3a6025e4f6cf9"
+  },
+  {
+    "path": "data\\training\\rows-256.tpk",
+    "bytes": 2598303,
+    "sha256": "59c911b5d391d586d568e6568896eb752d97c9608988ab582571b4ab8bf6e5ac"
+  },
+  {
+    "path": "data\\training\\rows-64.tpk",
+    "bytes": 2817461,
+    "sha256": "d16571e39738ba7e8062cd6d1295a05f002521be31ae946ce678549de5a39f20"
+  },
+  {
+    "path": "data\\training\\training.raw",
+    "bytes": 7995392,
+    "sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395"
+  }
+]

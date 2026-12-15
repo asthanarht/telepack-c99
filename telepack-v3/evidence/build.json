@@ -1,0 +1,259 @@
+{
+  "utc": "2026-12-14T20:16:03Z",
+  "compiler": "zig.exe",
+  "compiler_sha256": "13923f5dc9e60d4b28ea67e299bcd07c6ce399c072b5ee51cda8609d6b5a5b02",
+  "compiler_version": "clang version 19.1.7 (https://github.com/ziglang/zig-bootstrap de1b01a8c1dddf75a560123ac1c2ab182b4830da)\nTarget: aarch64-unknown-windows-gnu\nThread model: posix\n",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "commands": [
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "telepack.c",
+        "bench_telepack.c",
+        "-o",
+        ".\\build\\telepack.exe"
+      ],
+      "seconds": 1.480163200001698,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "telepack.c",
+        "test_telepack.c",
+        "-o",
+        ".\\build\\test-telepack.exe"
+      ],
+      "seconds": 1.335143499993137,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-target",
+        "x86_64-windows-gnu",
+        "telepack.c",
+        "bench_telepack.c",
+        "-o",
+        ".\\build\\telepack-x64.exe"
+      ],
+      "seconds": 1.6098664000019198,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-target",
+        "x86_64-windows-gnu",
+        "telepack.c",
+        "test_telepack.c",
+        "-o",
+        ".\\build\\test-telepack-x64.exe"
+      ],
+      "seconds": 1.376352199993562,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DTP_STATS",
+        "telepack.c",
+        "stats_telepack.c",
+        "-o",
+        ".\\build\\stats-telepack.exe"
+      ],
+      "seconds": 1.3614964000007603,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DTP_NO_PROBE",
+        "telepack.c",
+        "bench_telepack.c",
+        "-o",
+        ".\\build\\telepack-noprobe.exe"
+      ],
+      "seconds": 1.2060714999970514,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-DTP_PORTABLE_CRC",
+        "telepack.c",
+        "bench_telepack.c",
+        "-o",
+        ".\\build\\telepack-portable-crc.exe"
+      ],
+      "seconds": 1.0947286000009626,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-O1",
+        "-g",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=all",
+        "telepack.c",
+        "test_telepack.c",
+        "-o",
+        ".\\build\\test-telepack-ubsan.exe"
+      ],
+      "seconds": 1.38500500000373,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-c",
+        "telepack.c",
+        "-o",
+        ".\\build\\telepack-core.obj"
+      ],
+      "seconds": 1.165473100001691,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "binaries": {
+    "telepack.exe": {
+      "bytes": 188928,
+      "sha256": "5daf190fdb85ce352e392c3d4e7c9d0f60f8c35d4d4b933e0bf6f711f095932a"
+    },
+    "test-telepack.exe": {
+      "bytes": 204800,
+      "sha256": "c26e7cedc4390c44b33c3fa1b105af1ec044537922fb6ff94d29936490592022"
+    },
+    "telepack-x64.exe": {
+      "bytes": 222208,
+      "sha256": "dd8989fb0bf25eb5f0e68e6edf075b247465b8a070ea83ba218d1f96dda0250b"
+    },
+    "test-telepack-x64.exe": {
+      "bytes": 240128,
+      "sha256": "6dd79e81beaea5792be8b7ff78327a11607f60d755878d0387c0dd69cb608b46"
+    },
+    "stats-telepack.exe": {
+      "bytes": 184320,
+      "sha256": "f8a5db3b15cf4e193e440fbb41523ea5b3467e24dcb6bd47871bb907cabc44a5"
+    },
+    "telepack-noprobe.exe": {
+      "bytes": 188928,
+      "sha256": "72a52fb29fb3a08a214f05e88ab3b844da7f2a87e3bcda5a16dda03a88a824e7"
+    },
+    "telepack-portable-crc.exe": {
+      "bytes": 189440,
+      "sha256": "988f176e345ac31ec0588a30d7825be9ee11d93d31ad0cd4a722f4bc9cf9ca92"
+    },
+    "test-telepack-ubsan.exe": {
+      "bytes": 205312,
+      "sha256": "c632910df94701c8c569870ff9ea994af7c98bf5ddeb1b7e46c09427160e8a41"
+    }
+  },
+  "core_object_undefined_symbols": [
+    "memcpy",
+    "memset",
+    "memcmp"
+  ]
+}

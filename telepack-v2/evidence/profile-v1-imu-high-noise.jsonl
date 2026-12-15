@@ -1,0 +1,3 @@
+{"raw_bytes":61000000,"frames":3907,"frequency":10000000,"ingest":1552811,"emit_incl_crc":3433892,"parse_incl_crc":1827620,"scatter":1189664,"crc_replay":532798}
+{"raw_bytes":61000000,"frames":3907,"frequency":10000000,"ingest":1440112,"emit_incl_crc":3232888,"parse_incl_crc":1673444,"scatter":1062482,"crc_replay":509140}
+{"raw_bytes":61000000,"frames":3907,"frequency":10000000,"ingest":1514879,"emit_incl_crc":3237573,"parse_incl_crc":1869054,"scatter":1219071,"crc_replay":508543}

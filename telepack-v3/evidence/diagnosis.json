@@ -1,0 +1,25 @@
+{
+  "imu-high-noise": {
+    "eligible_hits": 1345,
+    "residuals": 5953353
+  },
+  "gps-odometry": {
+    "eligible_hits": 0,
+    "residuals": 0
+  },
+  "battery-thermal": {
+    "eligible_hits": 0,
+    "residuals": 0
+  },
+  "bursty-counters": {
+    "eligible_hits": 0,
+    "residuals": 0
+  },
+  "hapt-imu": {
+    "eligible_hits": 1310838,
+    "residuals": 6550686,
+    "all_values": 6736632,
+    "repeat_earlier": 6677303,
+    "repeat_in_frame": 2482945
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-14T16:36:37.468745+00:00",
+  "bytes": 61000000,
+  "sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "generation": {
+    "command": [
+      ".\\build\\telepack.exe",
+      "generate",
+      "1",
+      "1000000",
+      "710093",
+      ".\\data\\heldout\\imu-high-noise.raw"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "generator: profile=1 rows=1000000 seed=710093 row_bytes=61\n"
+  },
+  "trace": {
+    "name": "imu-high-noise",
+    "rows": 1000000,
+    "seed": 710093,
+    "profile": "imu"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "battery-thermal": {
+    "frame_headers": 203216,
+    "column_headers": 140652,
+    "data_frames": 3907,
+    "rows": 1000000,
+    "columns": {
+      "U64_TS": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 189455,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "I64": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 62506,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "F64": {
+        "raw_bytes": 16000000,
+        "payload_bytes": 319928,
+        "raw_records": 0,
+        "predictive_records": 7814
+      },
+      "F32": {
+        "raw_bytes": 28000000,
+        "payload_bytes": 997820,
+        "raw_records": 0,
+        "predictive_records": 27349
+      },
+      "BOOL_PACK": {
+        "raw_bytes": 1000000,
+        "payload_bytes": 125000,
+        "raw_records": 0,
+        "predictive_records": 3907
+      }
+    },
+    "archive_bytes": 2038577,
+    "total_overhead": 343868
+  },
+  "bursty-counters": {
+    "frame_headers": 203216,
+    "column_headers": 140652,
+    "data_frames": 3907,
+    "rows": 1000000,
+    "columns": {
+      "U64_TS": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 4488195,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "I64": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 288714,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "F64": {
+        "raw_bytes": 16000000,
+        "payload_bytes": 3152428,
+        "raw_records": 0,
+        "predictive_records": 7814
+      },
+      "F32": {
+        "raw_bytes": 28000000,
+        "payload_bytes": 5712186,
+        "raw_records": 0,
+        "predictive_records": 27349
+      },
+      "BOOL_PACK": {
+        "raw_bytes": 1000000,
+        "payload_bytes": 125000,
+        "raw_records": 0,
+        "predictive_records": 3907
+      }
+    },
+    "archive_bytes": 14110391,
+    "total_overhead": 343868
+  },
+  "gps-odometry": {
+    "frame_headers": 203216,
+    "column_headers": 140652,
+    "data_frames": 3907,
+    "rows": 1000000,
+    "columns": {
+      "U64_TS": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 189447,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "I64": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 437506,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "F64": {
+        "raw_bytes": 16000000,
+        "payload_bytes": 3155376,
+        "raw_records": 0,
+        "predictive_records": 7814
+      },
+      "F32": {
+        "raw_bytes": 28000000,
+        "payload_bytes": 14610217,
+        "raw_records": 0,
+        "predictive_records": 27349
+      },
+      "BOOL_PACK": {
+        "raw_bytes": 1000000,
+        "payload_bytes": 125000,
+        "raw_records": 0,
+        "predictive_records": 3907
+      }
+    },
+    "archive_bytes": 18861414,
+    "total_overhead": 343868
+  },
+  "imu-high-noise": {
+    "frame_headers": 203216,
+    "column_headers": 140652,
+    "data_frames": 3907,
+    "rows": 1000000,
+    "columns": {
+      "U64_TS": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 189415,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "I64": {
+        "raw_bytes": 8000000,
+        "payload_bytes": 437506,
+        "raw_records": 0,
+        "predictive_records": 3907
+      },
+      "F64": {
+        "raw_bytes": 16000000,
+        "payload_bytes": 3151840,
+        "raw_records": 0,
+        "predictive_records": 7814
+      },
+      "F32": {
+        "raw_bytes": 28000000,
+        "payload_bytes": 25239183,
+        "raw_records": 23442,
+        "predictive_records": 3907
+      },
+      "BOOL_PACK": {
+        "raw_bytes": 1000000,
+        "payload_bytes": 125000,
+        "raw_records": 0,
+        "predictive_records": 3907
+      }
+    },
+    "archive_bytes": 29486812,
+    "total_overhead": 343868
+  }
+}

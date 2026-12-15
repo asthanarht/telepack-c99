@@ -1,0 +1,79 @@
+{
+  "trace": "mhealth",
+  "codec": "v4",
+  "repeat": 1,
+  "archive": "mhealth-v4-1.tpk",
+  "raw_bytes": 233423040,
+  "raw_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5",
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "dddddddddddddddddddddddi",
+      "mhealth.raw",
+      "mhealth-v4-1.tpk",
+      "256"
+    ],
+    "seconds": 0.44440259999828413,
+    "peak_bytes": 6606848,
+    "stdout": "",
+    "stderr": "telepack: rows=1215745 frames=7152 row_capacity=170\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "mhealth-v4-1.tpk",
+      "mhealth-v4-1.restored"
+    ],
+    "seconds": 0.4708743999945,
+    "peak_bytes": 6610944,
+    "stdout": "",
+    "stderr": "telepack: rows=1215745 frames=7152\r\n",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T21:02:03.787582+00:00",
+  "archive_bytes": 73974976,
+  "archive_sha256": "9f07a58263b4f8ee9a1a88af549feb5ae3fa3fd20cebd0d43df3dc0d97276e0b",
+  "restored_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5",
+  "layout": {
+    "rows": 1215745,
+    "frames": 7152,
+    "keyframes": 447,
+    "headers": 972736,
+    "exceptions": 471576,
+    "modes": {
+      "7": {
+        "blocks": 159084,
+        "values": 27042095,
+        "payload": 66985666
+      },
+      "5": {
+        "blocks": 396,
+        "values": 67320,
+        "payload": 476519
+      },
+      "2": {
+        "blocks": 6900,
+        "values": 1172905,
+        "payload": 55200
+      },
+      "8": {
+        "blocks": 5015,
+        "values": 852550,
+        "payload": 5480723
+      },
+      "3": {
+        "blocks": 252,
+        "values": 42840,
+        "payload": 2772
+      },
+      "0": {
+        "blocks": 1,
+        "values": 170,
+        "payload": 1360
+      }
+    }
+  }
+}

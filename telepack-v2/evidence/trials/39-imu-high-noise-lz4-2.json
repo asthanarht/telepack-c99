@@ -1,0 +1,44 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "lz4",
+  "repeat": 2,
+  "utc": "2026-12-14T19:03:22.909982+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "archive": "imu-high-noise-lz4-2.lz4",
+  "bytes": 47065674,
+  "sha256": "e0fe235fe0f093f2335286177be15aec50b19de8068d8d14b841a4ddd0004889",
+  "layout": {
+    "content_checksum": true
+  },
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "imu-high-noise.raw",
+      "imu-high-noise-lz4-2.lz4"
+    ],
+    "seconds": 0.33002289998694323,
+    "peak_bytes": 15851520,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "imu-high-noise-lz4-2.lz4",
+      "imu-high-noise-lz4-2.restored"
+    ],
+    "seconds": 0.24110189999919385,
+    "peak_bytes": 38821888,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  }
+}

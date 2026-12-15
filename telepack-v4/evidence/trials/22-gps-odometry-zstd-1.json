@@ -1,0 +1,47 @@
+{
+  "trace": "gps-odometry",
+  "codec": "zstd",
+  "repeat": 1,
+  "archive": "gps-odometry-zstd-1.zst",
+  "raw_bytes": 61000000,
+  "raw_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "encode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      "gps-odometry.raw",
+      "-o",
+      "gps-odometry-zstd-1.zst"
+    ],
+    "seconds": 56.37160299999232,
+    "peak_bytes": 100917248,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-d",
+      "gps-odometry-zstd-1.zst",
+      "-o",
+      "gps-odometry-zstd-1.restored"
+    ],
+    "seconds": 0.3415733000001637,
+    "peak_bytes": 16416768,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T20:48:18.861061+00:00",
+  "archive_bytes": 27050103,
+  "archive_sha256": "29b8a7f180ed736a4688ab56ffa978d35628087a0fab39a1a68ec80ab7339a90",
+  "restored_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "layout": {
+    "content_checksum": true
+  }
+}

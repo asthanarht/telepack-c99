@@ -1,0 +1,44 @@
+{
+  "trace": "hapt-imu",
+  "codec": "lz4",
+  "repeat": 2,
+  "utc": "2026-12-14T19:01:51.257465+00:00",
+  "raw_bytes": 53893056,
+  "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "archive": "hapt-imu-lz4-2.lz4",
+  "bytes": 29748842,
+  "sha256": "60de4493cb265e16c8fd4b74dadfbfca170066203947702d3fcf27ba4af0bb81",
+  "layout": {
+    "content_checksum": true
+  },
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "hapt-imu.raw",
+      "hapt-imu-lz4-2.lz4"
+    ],
+    "seconds": 0.33554900001036003,
+    "peak_bytes": 16318464,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "hapt-imu-lz4-2.lz4",
+      "hapt-imu-lz4-2.restored"
+    ],
+    "seconds": 0.17867899998964276,
+    "peak_bytes": 37974016,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  }
+}

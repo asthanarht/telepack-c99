@@ -1,0 +1,16 @@
+{
+  "purpose": "Phase 3 retrospective paired synthetic comparison plus first unmeasured real IMU evaluation; local freeze, not independent preregistration",
+  "traces": ["imu-high-noise", "gps-odometry", "battery-thermal", "bursty-counters", "hapt-imu"],
+  "schemas": {"synthetic": "Tffffffddfib", "hapt-imu": "dddddd"},
+  "real": "UCI HAPT DOI 10.24432/C54G7M; all 61 paired raw accelerometer and gyroscope logs, six binary64 fields (48 bytes per row), no invented fields. Compare the binary target, not the original numeric text.",
+  "row_target": 256,
+  "policy": "Same compiled encoder on every input. Fixed 32-lane groups, 1/8 change threshold, exact choice in SPEC.md. Earlier synthetic results and v1 stage profiling are known. No v2 held-out results or real compression measurements before the freeze. No tuning after freeze.",
+  "codecs": ["v1","v2","lz4","zstd"],
+  "repeats": 3,
+  "order_seed": 183731,
+  "cpu": 0,
+  "measure": "All codecs fresh native ARM64 processes, pinned after spawn. LZ4 level 1 and Zstd level 19 single threaded with content checksums. Uncompressed decimal MB / median total seconds per direction; include startup, file I/O, all conversion and CRC, shutdown. Maximum child lifetime peak in KiB. No clock lock or cache flush. Preserve all repetitions.",
+  "integrity": "Full file byte comparison and SHA256 for every decoded file. Repeated archive hashes match. Independent TPK CRC and length accounting. Recheck original four input hashes and native binaries.",
+  "goals": "Above 500 MB/s for both encode and decode per input end to end. Compare against both competitors for both directions and complete on-disk bytes. Report regressions. No substituting internal timings for end-to-end speed.",
+  "profile": "Three separate QPC passes each for IMU/GPS and v1/v2, CPU 0. Four disjoint in-memory stages; CRC replay on full frames is an indicative extra measurement, not an additive stage. No branch miss counters measured."
+}

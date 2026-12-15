@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-14T16:36:38.531935+00:00",
+  "bytes": 61000000,
+  "sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "generation": {
+    "command": [
+      ".\\build\\telepack.exe",
+      "generate",
+      "2",
+      "1000000",
+      "830477",
+      ".\\data\\heldout\\gps-odometry.raw"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "generator: profile=2 rows=1000000 seed=830477 row_bytes=61\n"
+  },
+  "trace": {
+    "name": "gps-odometry",
+    "rows": 1000000,
+    "seed": 830477,
+    "profile": "gps"
+  }
+}

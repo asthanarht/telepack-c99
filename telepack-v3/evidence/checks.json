@@ -1,0 +1,183 @@
+{
+  "test-telepack": "PASS checks=520179 encoder_bytes=41568 decoder_bytes=37472",
+  "test-telepack-x64": "PASS checks=520179 encoder_bytes=41568 decoder_bytes=37472",
+  "test-telepack-ubsan": "PASS checks=520179 encoder_bytes=41568 decoder_bytes=37472",
+  "v1_example_decoded_by_v3": true,
+  "v2_example_decoded_by_v3": true,
+  "invalid-0": "telepack: truncated frame",
+  "invalid-1": "telepack: bytes after end frame or read error",
+  "invalid-2": "telepack: CRC32 mismatch",
+  "invalid-3": "telepack: malformed frame",
+  "development-ieee": {
+    "raw_sha256": "d848687c90c0d3d80197a891d1d836a3f712b9a53f313e6f58a70164997b8fed",
+    "archive_bytes": 1158,
+    "restored_sha256": "d848687c90c0d3d80197a891d1d836a3f712b9a53f313e6f58a70164997b8fed",
+    "archive_sha256": "f2f170863382cdd35a472dc4126bcacef068093e2db36424c49c88aaaaf85754",
+    "x64_identical": true,
+    "portable_crc_identical": true,
+    "x64_decode": true,
+    "layout": {
+      "rows": 520,
+      "data_frames": 3,
+      "headers": 186,
+      "channel:type:mode": {
+        "0:4:6": {
+          "blocks": 3,
+          "bytes": 456
+        },
+        "1:3:6": {
+          "blocks": 3,
+          "bytes": 516
+        }
+      }
+    }
+  },
+  "development-training": {
+    "raw_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395",
+    "archive_bytes": 2312148,
+    "restored_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395",
+    "archive_sha256": "1823a86e37106e42da5d8ef814e166563b4d0611a6a640d8e721a048d0f653cf",
+    "x64_identical": true,
+    "portable_crc_identical": true,
+    "x64_decode": true,
+    "layout": {
+      "rows": 131072,
+      "data_frames": 512,
+      "headers": 45108,
+      "channel:type:mode": {
+        "0:1:4": {
+          "blocks": 391,
+          "bytes": 6743
+        },
+        "1:4:5": {
+          "blocks": 512,
+          "bytes": 306772
+        },
+        "2:4:5": {
+          "blocks": 512,
+          "bytes": 307466
+        },
+        "3:4:5": {
+          "blocks": 512,
+          "bytes": 307370
+        },
+        "4:4:5": {
+          "blocks": 512,
+          "bytes": 307104
+        },
+        "5:4:5": {
+          "blocks": 512,
+          "bytes": 306636
+        },
+        "6:4:5": {
+          "blocks": 512,
+          "bytes": 307130
+        },
+        "7:3:5": {
+          "blocks": 512,
+          "bytes": 200972
+        },
+        "8:3:5": {
+          "blocks": 512,
+          "bytes": 149542
+        },
+        "9:4:1": {
+          "blocks": 33,
+          "bytes": 1484
+        },
+        "10:2:1": {
+          "blocks": 512,
+          "bytes": 57344
+        },
+        "11:5:2": {
+          "blocks": 512,
+          "bytes": 512
+        },
+        "9:4:2": {
+          "blocks": 479,
+          "bytes": 1916
+        },
+        "0:1:1": {
+          "blocks": 121,
+          "bytes": 6049
+        }
+      }
+    }
+  },
+  "development-hapt-imu": {
+    "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+    "archive_bytes": 31894930,
+    "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+    "archive_sha256": "27ae04436c8470aaf9319a9f59d7ccf6d345129fb32dd0d6b235735b1de443c4",
+    "x64_identical": true,
+    "portable_crc_identical": true,
+    "x64_decode": true,
+    "layout": {
+      "rows": 1122772,
+      "data_frames": 4386,
+      "headers": 280750,
+      "channel:type:mode": {
+        "0:3:6": {
+          "blocks": 3972,
+          "bytes": 4572358
+        },
+        "1:3:6": {
+          "blocks": 4257,
+          "bytes": 5221019
+        },
+        "2:3:6": {
+          "blocks": 4317,
+          "bytes": 5377217
+        },
+        "3:3:6": {
+          "blocks": 4383,
+          "bytes": 5139251
+        },
+        "4:3:6": {
+          "blocks": 4385,
+          "bytes": 5186418
+        },
+        "5:3:6": {
+          "blocks": 4376,
+          "bytes": 5032791
+        },
+        "5:3:5": {
+          "blocks": 10,
+          "bytes": 16569
+        },
+        "1:3:5": {
+          "blocks": 129,
+          "bytes": 229340
+        },
+        "0:3:5": {
+          "blocks": 414,
+          "bytes": 709926
+        },
+        "4:3:5": {
+          "blocks": 1,
+          "bytes": 1679
+        },
+        "2:3:5": {
+          "blocks": 69,
+          "bytes": 122525
+        },
+        "3:3:5": {
+          "blocks": 3,
+          "bytes": 5087
+        }
+      }
+    }
+  },
+  "sources": {
+    "telepack.c": "cf20eab72ee93bb1c960e01e671b390632e4d66f407d302e3c270a62ef9ed09d",
+    "telepack.h": "3835afd6226ec0fe96c638fe5fd222e2f511239f90a41ac10f15e3583dcb4808",
+    "bench_telepack.c": "ced86cfeffbb9b785561e909bc7117e2b5ec9bcc64fa2be623c6a85ef608879f",
+    "test_telepack.c": "2c4760529a41ab4faa4158eec9d66e0e7f7188c3184e2b8f3ce2e91e7ce5e4cb",
+    "stats_telepack.c": "993a12aa3d1d7ca4ee00936fc3bfcba609f3df66a5a72a3f55fc1c65fa5c51f8",
+    "build.py": "c9a9800dd0867db92d9f92f7bb8fcaddaacc58ea02131895bcaf06e5b3671a6c",
+    "experiment.py": "0cdfb0171191e1386d74aa9be6d4e323caceff06657a6bbd0064c58204a6ac14",
+    "protocol.json": "40a60053155ffa557b8a3855b9bbbee8813c759b6d87631de44729259af765c1",
+    "SPEC.md": "0d45a02af4ed477072d03392dc8fd06d54989f642ae404766effb7c96415f494"
+  },
+  "binary": "5daf190fdb85ce352e392c3d4e7c9d0f60f8c35d4d4b933e0bf6f711f095932a"
+}

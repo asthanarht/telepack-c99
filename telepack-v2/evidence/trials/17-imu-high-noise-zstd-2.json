@@ -1,0 +1,47 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "zstd",
+  "repeat": 2,
+  "utc": "2026-12-14T18:58:40.475273+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "archive": "imu-high-noise-zstd-2.zst",
+  "bytes": 33314301,
+  "sha256": "92e79eb8de52aeb4df2bc8ecc000ece3e45a16182d5afb68a57a103c6984ab5a",
+  "layout": {
+    "content_checksum": true
+  },
+  "encode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      "imu-high-noise.raw",
+      "-o",
+      "imu-high-noise-zstd-2.zst"
+    ],
+    "seconds": 41.37375090000569,
+    "peak_bytes": 100933632,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-d",
+      "imu-high-noise-zstd-2.zst",
+      "-o",
+      "imu-high-noise-zstd-2.restored"
+    ],
+    "seconds": 0.5132315000082599,
+    "peak_bytes": 16490496,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  }
+}

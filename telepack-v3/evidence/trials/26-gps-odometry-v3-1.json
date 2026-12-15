@@ -1,0 +1,105 @@
+{
+  "trace": "gps-odometry",
+  "codec": "v3",
+  "repeat": 1,
+  "utc": "2026-12-14T20:22:59.924260+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "restored_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "archive": "gps-odometry-v3-1.tpk",
+  "bytes": 16883445,
+  "sha256": "9d2653940bdf47bb7145ce9512e7f35bd8392daa7d69049b9bfcdf954d44627b",
+  "layout": {
+    "rows": 1000000,
+    "data_frames": 3907,
+    "headers": 343868,
+    "channel:type:mode": {
+      "0:1:4": {
+        "blocks": 2962,
+        "bytes": 51186
+      },
+      "1:4:5": {
+        "blocks": 3907,
+        "bytes": 2216250
+      },
+      "2:4:5": {
+        "blocks": 3907,
+        "bytes": 2214817
+      },
+      "3:4:5": {
+        "blocks": 3907,
+        "bytes": 2215101
+      },
+      "4:4:5": {
+        "blocks": 3907,
+        "bytes": 2217033
+      },
+      "5:4:5": {
+        "blocks": 3907,
+        "bytes": 2215450
+      },
+      "6:4:5": {
+        "blocks": 3907,
+        "bytes": 2214231
+      },
+      "7:3:5": {
+        "blocks": 3907,
+        "bytes": 1535864
+      },
+      "8:3:5": {
+        "blocks": 3907,
+        "bytes": 1145330
+      },
+      "9:4:1": {
+        "blocks": 245,
+        "bytes": 11035
+      },
+      "10:2:1": {
+        "blocks": 3907,
+        "bytes": 437506
+      },
+      "11:5:2": {
+        "blocks": 3907,
+        "bytes": 3907
+      },
+      "9:4:2": {
+        "blocks": 3662,
+        "bytes": 14648
+      },
+      "0:1:1": {
+        "blocks": 945,
+        "bytes": 47219
+      }
+    }
+  },
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      "gps-odometry.raw",
+      "gps-odometry-v3-1.tpk",
+      "256"
+    ],
+    "seconds": 0.1692730000067968,
+    "peak_bytes": 6557696,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0,
+    "system_busy_percent": 14.8
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "gps-odometry-v3-1.tpk",
+      "gps-odometry-v3-1.restored"
+    ],
+    "seconds": 0.13234739999461453,
+    "peak_bytes": 6553600,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0,
+    "system_busy_percent": 23.1
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "trace": "bursty-counters",
+  "codec": "v1",
+  "repeat": 1,
+  "utc": "2026-12-14T19:04:56.851148+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "archive": "bursty-counters-v1-1.tpk",
+  "bytes": 14110391,
+  "sha256": "9f7f8c97f9ff400b1dc51532a6e41ae051b419ba75456817f49ca4333cdc3ae4",
+  "layout": {
+    "rows": 1000000,
+    "data_frames": 3907,
+    "headers": 343868,
+    "channel:type:mode": {
+      "0:1:1": {
+        "blocks": 3907,
+        "bytes": 4488195
+      },
+      "1:4:1": {
+        "blocks": 3907,
+        "bytes": 928496
+      },
+      "2:4:1": {
+        "blocks": 3907,
+        "bytes": 927958
+      },
+      "3:4:1": {
+        "blocks": 3907,
+        "bytes": 928543
+      },
+      "4:4:1": {
+        "blocks": 3907,
+        "bytes": 928223
+      },
+      "5:4:1": {
+        "blocks": 3907,
+        "bytes": 928244
+      },
+      "6:4:1": {
+        "blocks": 3907,
+        "bytes": 927879
+      },
+      "7:3:1": {
+        "blocks": 3907,
+        "bytes": 1784235
+      },
+      "8:3:1": {
+        "blocks": 3907,
+        "bytes": 1368193
+      },
+      "9:4:1": {
+        "blocks": 3907,
+        "bytes": 142843
+      },
+      "10:2:1": {
+        "blocks": 3907,
+        "bytes": 288714
+      },
+      "11:5:1": {
+        "blocks": 3907,
+        "bytes": 125000
+      }
+    }
+  },
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      "bursty-counters.raw",
+      "bursty-counters-v1-1.tpk",
+      "256"
+    ],
+    "seconds": 0.28578670001297724,
+    "peak_bytes": 6549504,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "bursty-counters-v1-1.tpk",
+      "bursty-counters-v1-1.restored"
+    ],
+    "seconds": 0.3519729000108782,
+    "peak_bytes": 6549504,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0
+  },
+  "v2_decodes_legacy": true
+}

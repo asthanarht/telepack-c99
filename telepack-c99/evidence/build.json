@@ -1,0 +1,279 @@
+{
+  "utc": "2026-12-14T16:34:53Z",
+  "compiler": ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+  "compiler_sha256": "13923f5dc9e60d4b28ea67e299bcd07c6ce399c072b5ee51cda8609d6b5a5b02",
+  "compiler_version": "clang version 19.1.7 (https://github.com/ziglang/zig-bootstrap de1b01a8c1dddf75a560123ac1c2ab182b4830da)\nTarget: aarch64-unknown-windows-gnu\nThread model: posix\nInstalledDir: ./native-benchmark/tools/zig-aarch64-windows-0.14.1\n",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "commands": [
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "telepack.c",
+        "bench_telepack.c",
+        "-o",
+        ".\\build\\telepack.exe"
+      ],
+      "seconds": 0.8478436000004876,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "telepack.c",
+        "test_telepack.c",
+        "-o",
+        ".\\build\\test-telepack.exe"
+      ],
+      "seconds": 0.7607549999956973,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-target",
+        "x86_64-windows-gnu",
+        "telepack.c",
+        "bench_telepack.c",
+        "-o",
+        ".\\build\\telepack-x64.exe"
+      ],
+      "seconds": 25.48806070000137,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-target",
+        "x86_64-windows-gnu",
+        "telepack.c",
+        "test_telepack.c",
+        "-o",
+        ".\\build\\test-telepack-x64.exe"
+      ],
+      "seconds": 0.8986184000023059,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-O1",
+        "-g",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=all",
+        "telepack.c",
+        "test_telepack.c",
+        "-o",
+        ".\\build\\test-telepack-ubsan.exe"
+      ],
+      "seconds": 18315.88314759999,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Werror",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-ffreestanding",
+        "-fno-builtin",
+        "-c",
+        "telepack.c",
+        "-o",
+        ".\\build\\telepack-core.obj"
+      ],
+      "seconds": 0.6669769000000088,
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-DNDEBUG",
+        "-D_WIN32_WINNT=0x0601",
+        "-I",
+        ".\\tools\\lz4-1.11.1\\lib",
+        ".\\tools\\lz4-1.11.1\\lib\\lz4.c",
+        ".\\tools\\lz4-1.11.1\\lib\\lz4file.c",
+        ".\\tools\\lz4-1.11.1\\lib\\lz4frame.c",
+        ".\\tools\\lz4-1.11.1\\lib\\lz4hc.c",
+        ".\\tools\\lz4-1.11.1\\lib\\xxhash.c",
+        ".\\tools\\lz4-1.11.1\\programs\\bench.c",
+        ".\\tools\\lz4-1.11.1\\programs\\lorem.c",
+        ".\\tools\\lz4-1.11.1\\programs\\lz4cli.c",
+        ".\\tools\\lz4-1.11.1\\programs\\lz4io.c",
+        ".\\tools\\lz4-1.11.1\\programs\\threadpool.c",
+        ".\\tools\\lz4-1.11.1\\programs\\timefn.c",
+        ".\\tools\\lz4-1.11.1\\programs\\util.c",
+        "-o",
+        ".\\build\\lz4.exe"
+      ],
+      "seconds": 2.490794099998311,
+      "exit": 0,
+      "stdout": "",
+      "stderr": "In file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:5:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    5 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\n.\\tools\\lz4-1.11.1\\programs\\threadpool.c:104:3: warning: redefinition of typedef 'TPool' is a C11 feature [-Wtypedef-redefinition]\n  104 | } TPool;\n      |   ^\n.\\tools\\lz4-1.11.1\\programs/threadpool.h:32:24: note: previous definition is here\n   32 | typedef struct TPool_s TPool;\n      |                        ^\n2 warnings generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n"
+    },
+    {
+      "command": [
+        ".\\native-benchmark\\tools\\zig-aarch64-windows-0.14.1\\zig.exe",
+        "cc",
+        "-std=c99",
+        "-O3",
+        "-DNDEBUG",
+        "-DZSTD_LEGACY_SUPPORT=0",
+        "-DXXH_NAMESPACE=ZSTD_",
+        "-D_WIN32_WINNT=0x0601",
+        "-I",
+        ".\\tools\\zstd-1.5.7\\lib",
+        "-I",
+        ".\\tools\\zstd-1.5.7\\lib\\common",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\debug.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\entropy_common.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\error_private.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\fse_decompress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\pool.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\threading.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\xxhash.c",
+        ".\\tools\\zstd-1.5.7\\lib\\common\\zstd_common.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\fse_compress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\hist.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\huf_compress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_compress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_compress_literals.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_compress_sequences.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_compress_superblock.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_double_fast.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_fast.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_lazy.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_ldm.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_opt.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstd_preSplit.c",
+        ".\\tools\\zstd-1.5.7\\lib\\compress\\zstdmt_compress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\decompress\\huf_decompress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\decompress\\zstd_ddict.c",
+        ".\\tools\\zstd-1.5.7\\lib\\decompress\\zstd_decompress.c",
+        ".\\tools\\zstd-1.5.7\\lib\\decompress\\zstd_decompress_block.c",
+        ".\\tools\\zstd-1.5.7\\lib\\dictBuilder\\cover.c",
+        ".\\tools\\zstd-1.5.7\\lib\\dictBuilder\\divsufsort.c",
+        ".\\tools\\zstd-1.5.7\\lib\\dictBuilder\\fastcover.c",
+        ".\\tools\\zstd-1.5.7\\lib\\dictBuilder\\zdict.c",
+        ".\\tools\\zstd-1.5.7\\programs\\benchfn.c",
+        ".\\tools\\zstd-1.5.7\\programs\\benchzstd.c",
+        ".\\tools\\zstd-1.5.7\\programs\\datagen.c",
+        ".\\tools\\zstd-1.5.7\\programs\\dibio.c",
+        ".\\tools\\zstd-1.5.7\\programs\\fileio.c",
+        ".\\tools\\zstd-1.5.7\\programs\\fileio_asyncio.c",
+        ".\\tools\\zstd-1.5.7\\programs\\lorem.c",
+        ".\\tools\\zstd-1.5.7\\programs\\timefn.c",
+        ".\\tools\\zstd-1.5.7\\programs\\util.c",
+        ".\\tools\\zstd-1.5.7\\programs\\zstdcli.c",
+        ".\\tools\\zstd-1.5.7\\programs\\zstdcli_trace.c",
+        "-o",
+        ".\\build\\zstd.exe"
+      ],
+      "seconds": 6.028982199990423,
+      "exit": 0,
+      "stdout": "",
+      "stderr": "In file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n        7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN3 | In file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WI#NNT 0x0601\n      |         ^\nd<command line>:3In file included from 2_3:9: note: previous definition is here\n<built-in>W:e428:\nf    3 | in#e <command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    dIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7_e7fine _WIN32_WINNT | I#d | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WINN 0x0NW32_efWINNTT 0in INe 32__WaWIN32_WINNT 0x0601\n      |         ^\nx<command line>:3:9: note: previous definition is here\n    3 | #define _WIN30020INx0a00_WI0\nN      |         ^\na00\n      |         ^\n\n      |         ^\nNNT 0x0a00T 0x0a00\n      |         ^\n\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\nIn file included from <built-in>:428:\n<command line>:7    7 | :9:#de warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\nf    ine _WI7 | #deN32_WINNT 0x060f1\n      | ine _        ^\nWIN32_WINNT <command line>:0x0601\n      3|         ^\n:9: note: previous definition is here\n<command line>:3    3 | :9: #dnote: previous definition is here\n    3 | #efindefinee _ _WWIIN3N322__WINWINNT NT0x0a0 00\n      |         ^\nx0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\nIn file included from <built-in>:428:\n<command line>:7:9: warning: '_WIN32_WINNT' macro redefined [-Wmacro-redefined]\n    7 | #define _WIN32_WINNT 0x0601\n      |         ^\n<command line>:3:9: note: previous definition is here\n    3 | #define _WIN32_WINNT 0x0a00\n      |         ^\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n1 warning generated.\n"
+    }
+  ],
+  "binaries": {
+    "telepack.exe": {
+      "bytes": 173568,
+      "sha256": "9e6758a37e478d18c33c18347d31a3ee394bba655cbf578aba69620ff19ff22e"
+    },
+    "test-telepack.exe": {
+      "bytes": 178176,
+      "sha256": "7ad02ac247d639b0a6ecb26de0a26e5ef6f2999e484e545e6c153e7fd089c6ce"
+    },
+    "telepack-x64.exe": {
+      "bytes": 201216,
+      "sha256": "9f54483a70d6944ce709f32fc9b8f878145148d0e809584c4a29cef2e83d0e7b"
+    },
+    "test-telepack-x64.exe": {
+      "bytes": 207872,
+      "sha256": "8278430bdc39511e6b0ec0bdc25fb4b5302195c0e7d77e680199584da10f17e7"
+    },
+    "test-telepack-ubsan.exe": {
+      "bytes": 174592,
+      "sha256": "586e72f23a79a60dd23436fd5db6811b8e7d58ad7048a69118e1151008790e90"
+    },
+    "lz4.exe": {
+      "bytes": 393728,
+      "sha256": "ea5a5166c5a1a097ba7830c13669a02c772e817224bfc57a80fd18e1c6e43322"
+    },
+    "zstd.exe": {
+      "bytes": 789504,
+      "sha256": "90c3a34ee21573e1597edc0dbfe159fde092574fc2d71bebe25d1669a2ff2ce0"
+    }
+  },
+  "core_object_undefined_symbols": [
+    "memset",
+    "memcpy",
+    "memcmp"
+  ]
+}

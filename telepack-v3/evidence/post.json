@@ -1,0 +1,287 @@
+{
+  "imu-high-noise": {
+    "stats": {
+      "frames": 3907,
+      "rows": 1000000,
+      "columns": {
+        "raw": {
+          "count": 114,
+          "bytes": 117078
+        },
+        "predict": {
+          "count": 4824,
+          "bytes": 497797
+        },
+        "constant": {
+          "count": 3907,
+          "bytes": 15628
+        },
+        "runs": {
+          "count": 0,
+          "bytes": 0
+        },
+        "clock": {
+          "count": 2990,
+          "bytes": 61016
+        },
+        "xor_group": {
+          "count": 11698,
+          "bytes": 3761207
+        },
+        "cache_xor": {
+          "count": 23351,
+          "bytes": 22966577
+        }
+      },
+      "cache_xor_tags": {
+        "hit": {
+          "count": 1345,
+          "bits": 8070
+        },
+        "slot_trailing": {
+          "count": 4001783,
+          "bits": 121989693
+        },
+        "reuse_lead": {
+          "count": 960431,
+          "bits": 26557292
+        },
+        "new_lead": {
+          "count": 989794,
+          "bits": 33788658
+        }
+      }
+    },
+    "v3_bytes": 27622519,
+    "noprobe_bytes": 27616697,
+    "noprobe_sha256": "8f36f76083ca3f43ae5695d2ea575cfb81240b4c04ba61553ccf18baa729d4c4"
+  },
+  "gps-odometry": {
+    "stats": {
+      "frames": 3907,
+      "rows": 1000000,
+      "columns": {
+        "raw": {
+          "count": 0,
+          "bytes": 0
+        },
+        "predict": {
+          "count": 5097,
+          "bytes": 511051
+        },
+        "constant": {
+          "count": 7569,
+          "bytes": 41262
+        },
+        "runs": {
+          "count": 0,
+          "bytes": 0
+        },
+        "clock": {
+          "count": 2962,
+          "bytes": 60072
+        },
+        "xor_group": {
+          "count": 31256,
+          "bytes": 16067844
+        },
+        "cache_xor": {
+          "count": 0,
+          "bytes": 0
+        }
+      },
+      "cache_xor_tags": {
+        "hit": {
+          "count": 0,
+          "bits": 0
+        },
+        "slot_trailing": {
+          "count": 0,
+          "bits": 0
+        },
+        "reuse_lead": {
+          "count": 0,
+          "bits": 0
+        },
+        "new_lead": {
+          "count": 0,
+          "bits": 0
+        }
+      }
+    },
+    "v3_bytes": 16883445,
+    "noprobe_bytes": 16883445,
+    "noprobe_sha256": "9d2653940bdf47bb7145ce9512e7f35bd8392daa7d69049b9bfcdf954d44627b"
+  },
+  "battery-thermal": {
+    "stats": {
+      "frames": 3907,
+      "rows": 1000000,
+      "columns": {
+        "raw": {
+          "count": 0,
+          "bytes": 0
+        },
+        "predict": {
+          "count": 3143,
+          "bytes": 158479
+        },
+        "constant": {
+          "count": 40772,
+          "bytes": 318607
+        },
+        "runs": {
+          "count": 0,
+          "bytes": 0
+        },
+        "clock": {
+          "count": 2969,
+          "bytes": 60564
+        },
+        "xor_group": {
+          "count": 0,
+          "bytes": 0
+        },
+        "cache_xor": {
+          "count": 0,
+          "bytes": 0
+        }
+      },
+      "cache_xor_tags": {
+        "hit": {
+          "count": 0,
+          "bits": 0
+        },
+        "slot_trailing": {
+          "count": 0,
+          "bits": 0
+        },
+        "reuse_lead": {
+          "count": 0,
+          "bits": 0
+        },
+        "new_lead": {
+          "count": 0,
+          "bits": 0
+        }
+      }
+    },
+    "v3_bytes": 740866,
+    "noprobe_bytes": 740866,
+    "noprobe_sha256": "2ec7b10b94f43d70998d5e76c81d07b7759c2e9e0c2a5cc0ff6dfb00a4543131"
+  },
+  "bursty-counters": {
+    "stats": {
+      "frames": 3907,
+      "rows": 1000000,
+      "columns": {
+        "raw": {
+          "count": 0,
+          "bytes": 0
+        },
+        "predict": {
+          "count": 1216,
+          "bytes": 54975
+        },
+        "constant": {
+          "count": 23088,
+          "bytes": 152895
+        },
+        "runs": {
+          "count": 4907,
+          "bytes": 85941
+        },
+        "clock": {
+          "count": 3907,
+          "bytes": 2070326
+        },
+        "xor_group": {
+          "count": 13766,
+          "bytes": 6319347
+        },
+        "cache_xor": {
+          "count": 0,
+          "bytes": 0
+        }
+      },
+      "cache_xor_tags": {
+        "hit": {
+          "count": 0,
+          "bits": 0
+        },
+        "slot_trailing": {
+          "count": 0,
+          "bits": 0
+        },
+        "reuse_lead": {
+          "count": 0,
+          "bits": 0
+        },
+        "new_lead": {
+          "count": 0,
+          "bits": 0
+        }
+      }
+    },
+    "v3_bytes": 8886700,
+    "noprobe_bytes": 8886700,
+    "noprobe_sha256": "0f5b4e3b7c70ff6f928fcadcac5cd6003723a849de1bc0f724fa9c3b9dc2ca06"
+  },
+  "hapt-imu": {
+    "stats": {
+      "frames": 4386,
+      "rows": 1122772,
+      "columns": {
+        "raw": {
+          "count": 0,
+          "bytes": 0
+        },
+        "predict": {
+          "count": 0,
+          "bytes": 0
+        },
+        "constant": {
+          "count": 0,
+          "bytes": 0
+        },
+        "runs": {
+          "count": 0,
+          "bytes": 0
+        },
+        "clock": {
+          "count": 0,
+          "bytes": 0
+        },
+        "xor_group": {
+          "count": 626,
+          "bytes": 1087004
+        },
+        "cache_xor": {
+          "count": 25690,
+          "bytes": 30606124
+        }
+      },
+      "cache_xor_tags": {
+        "hit": {
+          "count": 1310838,
+          "bits": 7865028
+        },
+        "slot_trailing": {
+          "count": 3031717,
+          "bits": 110766038
+        },
+        "reuse_lead": {
+          "count": 1066449,
+          "bits": 57865160
+        },
+        "new_lead": {
+          "count": 1141682,
+          "bits": 66002220
+        }
+      }
+    },
+    "v3_bytes": 31894930,
+    "noprobe_bytes": 31790521,
+    "noprobe_sha256": "df0749c1cf9b07e1571fec1a94849f873842d995ab4cfc326c4c5328c2169ca7"
+  }
+}

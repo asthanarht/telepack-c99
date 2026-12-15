@@ -1,0 +1,5 @@
+trace,codec,ingest,emit_incl_crc,parse_incl_crc,scatter,crc_replay
+imu-high-noise,v1,129.7477,333.3826,142.3582,109.6711,47.1857
+imu-high-noise,v2,8.6825,52.4037,25.0287,8.9244,9.4059
+gps-odometry,v1,145.3256,226.153,268.1936,105.5596,29.6015
+gps-odometry,v2,9.8863,32.229,39.2718,6.8534,5.5504

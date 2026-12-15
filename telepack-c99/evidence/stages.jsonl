@@ -1,0 +1,39 @@
+{"utc": "2026-12-14T16:35:52.763585+00:00", "stage": "tests-passed", "commands": 24}
+{"utc": "2026-12-14T16:36:15.676263+00:00", "stage": "training-complete", "selected_target": 256}
+{"utc": "2026-12-14T16:36:29.494313+00:00", "stage": "frozen", "freeze_sha256": "94390a7d90bca4cacfb0917cc10d1c366f42f7844b4bfe96bf3ff83b4844ff89"}
+{"utc": "2026-12-14T16:37:22.312219+00:00", "stage": "trial-complete", "index": 0, "trace": "battery-thermal", "codec": "zstd", "repeat": 0, "archive_bytes": 2334522}
+{"utc": "2026-12-14T16:37:24.604374+00:00", "stage": "trial-complete", "index": 1, "trace": "battery-thermal", "codec": "telepack", "repeat": 0, "archive_bytes": 2038577}
+{"utc": "2026-12-14T16:38:40.196234+00:00", "stage": "trial-complete", "index": 2, "trace": "gps-odometry", "codec": "zstd", "repeat": 0, "archive_bytes": 27050103}
+{"utc": "2026-12-14T16:39:48.917646+00:00", "stage": "trial-complete", "index": 3, "trace": "gps-odometry", "codec": "zstd", "repeat": 1, "archive_bytes": 27050103}
+{"utc": "2026-12-14T16:40:07.751269+00:00", "stage": "trial-complete", "index": 4, "trace": "battery-thermal", "codec": "zstd", "repeat": 1, "archive_bytes": 2334522}
+{"utc": "2026-12-14T16:40:08.795603+00:00", "stage": "trial-complete", "index": 5, "trace": "battery-thermal", "codec": "telepack", "repeat": 1, "archive_bytes": 2038577}
+{"utc": "2026-12-14T16:40:10.071584+00:00", "stage": "trial-complete", "index": 6, "trace": "imu-high-noise", "codec": "telepack", "repeat": 1, "archive_bytes": 29486812}
+{"utc": "2026-12-14T16:40:12.492500+00:00", "stage": "trial-complete", "index": 7, "trace": "bursty-counters", "codec": "telepack", "repeat": 0, "archive_bytes": 14110391}
+{"utc": "2026-12-14T16:40:51.770114+00:00", "stage": "trial-complete", "index": 8, "trace": "imu-high-noise", "codec": "zstd", "repeat": 0, "archive_bytes": 33314301}
+{"utc": "2026-12-14T16:40:52.839443+00:00", "stage": "trial-complete", "index": 9, "trace": "battery-thermal", "codec": "telepack", "repeat": 2, "archive_bytes": 2038577}
+{"utc": "2026-12-14T16:40:54.086522+00:00", "stage": "trial-complete", "index": 10, "trace": "bursty-counters", "codec": "lz4", "repeat": 1, "archive_bytes": 22287570}
+{"utc": "2026-12-14T16:40:55.491430+00:00", "stage": "trial-complete", "index": 11, "trace": "imu-high-noise", "codec": "lz4", "repeat": 1, "archive_bytes": 47065674}
+{"utc": "2026-12-14T16:40:56.871907+00:00", "stage": "trial-complete", "index": 12, "trace": "gps-odometry", "codec": "lz4", "repeat": 0, "archive_bytes": 42201279}
+{"utc": "2026-12-14T16:40:57.958302+00:00", "stage": "trial-complete", "index": 13, "trace": "battery-thermal", "codec": "lz4", "repeat": 2, "archive_bytes": 6082441}
+{"utc": "2026-12-14T16:41:23.734923+00:00", "stage": "trial-complete", "index": 14, "trace": "imu-high-noise", "codec": "zstd", "repeat": 2, "archive_bytes": 33314301}
+{"utc": "2026-12-14T16:41:25.341857+00:00", "stage": "trial-complete", "index": 15, "trace": "imu-high-noise", "codec": "lz4", "repeat": 2, "archive_bytes": 47065674}
+{"utc": "2026-12-14T16:41:28.939949+00:00", "stage": "trial-complete", "index": 16, "trace": "gps-odometry", "codec": "telepack", "repeat": 1, "archive_bytes": 18861414}
+{"utc": "2026-12-14T16:41:30.421452+00:00", "stage": "trial-complete", "index": 17, "trace": "gps-odometry", "codec": "lz4", "repeat": 2, "archive_bytes": 42201279}
+{"utc": "2026-12-14T16:42:04.293557+00:00", "stage": "trial-complete", "index": 18, "trace": "gps-odometry", "codec": "zstd", "repeat": 2, "archive_bytes": 27050103}
+{"utc": "2026-12-14T16:42:05.576415+00:00", "stage": "trial-complete", "index": 19, "trace": "bursty-counters", "codec": "lz4", "repeat": 2, "archive_bytes": 22287570}
+{"utc": "2026-12-14T16:42:06.802624+00:00", "stage": "trial-complete", "index": 20, "trace": "bursty-counters", "codec": "telepack", "repeat": 1, "archive_bytes": 14110391}
+{"utc": "2026-12-14T16:42:08.121761+00:00", "stage": "trial-complete", "index": 21, "trace": "imu-high-noise", "codec": "telepack", "repeat": 0, "archive_bytes": 29486812}
+{"utc": "2026-12-14T16:42:09.483877+00:00", "stage": "trial-complete", "index": 22, "trace": "imu-high-noise", "codec": "telepack", "repeat": 2, "archive_bytes": 29486812}
+{"utc": "2026-12-14T16:42:11.005924+00:00", "stage": "trial-complete", "index": 23, "trace": "imu-high-noise", "codec": "lz4", "repeat": 0, "archive_bytes": 47065674}
+{"utc": "2026-12-14T16:42:29.248271+00:00", "stage": "trial-complete", "index": 24, "trace": "battery-thermal", "codec": "zstd", "repeat": 2, "archive_bytes": 2334522}
+{"utc": "2026-12-14T16:42:30.690292+00:00", "stage": "trial-complete", "index": 25, "trace": "gps-odometry", "codec": "lz4", "repeat": 1, "archive_bytes": 42201279}
+{"utc": "2026-12-14T16:42:31.967178+00:00", "stage": "trial-complete", "index": 26, "trace": "bursty-counters", "codec": "telepack", "repeat": 2, "archive_bytes": 14110391}
+{"utc": "2026-12-14T16:42:56.538554+00:00", "stage": "trial-complete", "index": 27, "trace": "bursty-counters", "codec": "zstd", "repeat": 0, "archive_bytes": 11975913}
+{"utc": "2026-12-14T16:43:21.918532+00:00", "stage": "trial-complete", "index": 28, "trace": "bursty-counters", "codec": "zstd", "repeat": 2, "archive_bytes": 11975913}
+{"utc": "2026-12-14T16:43:23.230718+00:00", "stage": "trial-complete", "index": 29, "trace": "gps-odometry", "codec": "telepack", "repeat": 0, "archive_bytes": 18861414}
+{"utc": "2026-12-14T16:43:24.520142+00:00", "stage": "trial-complete", "index": 30, "trace": "gps-odometry", "codec": "telepack", "repeat": 2, "archive_bytes": 18861414}
+{"utc": "2026-12-14T16:43:25.663627+00:00", "stage": "trial-complete", "index": 31, "trace": "battery-thermal", "codec": "lz4", "repeat": 1, "archive_bytes": 6082441}
+{"utc": "2026-12-14T16:43:26.997202+00:00", "stage": "trial-complete", "index": 32, "trace": "battery-thermal", "codec": "lz4", "repeat": 0, "archive_bytes": 6082441}
+{"utc": "2026-12-14T16:43:51.245961+00:00", "stage": "trial-complete", "index": 33, "trace": "bursty-counters", "codec": "zstd", "repeat": 1, "archive_bytes": 11975913}
+{"utc": "2026-12-14T16:44:15.617142+00:00", "stage": "trial-complete", "index": 34, "trace": "imu-high-noise", "codec": "zstd", "repeat": 1, "archive_bytes": 33314301}
+{"utc": "2026-12-14T16:44:16.909982+00:00", "stage": "trial-complete", "index": 35, "trace": "bursty-counters", "codec": "lz4", "repeat": 0, "archive_bytes": 22287570}

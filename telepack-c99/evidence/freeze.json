@@ -1,0 +1,243 @@
+{
+  "utc": "2026-12-14T16:36:29.313054+00:00",
+  "files_sha256": {
+    "telepack.h": "6e1fcd1f17599df4fbcb4adead3cdf5ddac6dda84fb0e82063cade4e7f2ec1ef",
+    "telepack.c": "056317a3f3c714ac9279d3439123317fa15d623d358224d2676caeef978402b2",
+    "bench_telepack.c": "39e5519d3302831c78206a81a6d61cb13e1930dc77d07f6516ddff6c026cb405",
+    "test_telepack.c": "8c4ed12e2ddd3d9bbdc2e2f8a5674965d2f9988d6a12b98a5815a867a013534f",
+    "build.py": "1de13894c3f727bc8891ea578591cfcdd15f7351dcb7c6e545e02b02c961c93a",
+    "benchmark.py": "9af7d55d1a5f075bd6d6c3b74977b804a05a261712138b98d735751d46ad77ce",
+    "SPEC.md": "48c099c97d31b5f820499901029d2026ae9ae70b6ad8f5a57c9b54fc2ca5b8ba",
+    "protocol.json": "c328483f85b9982d2d86bb64029e9659a6dc4a5173436ff697679c4f4a82d2eb"
+  },
+  "binary_sha256": {
+    "telepack": "9e6758a37e478d18c33c18347d31a3ee394bba655cbf578aba69620ff19ff22e",
+    "lz4": "ea5a5166c5a1a097ba7830c13669a02c772e817224bfc57a80fd18e1c6e43322",
+    "zstd": "90c3a34ee21573e1597edc0dbfe159fde092574fc2d71bebe25d1669a2ff2ce0"
+  },
+  "build_sha256": "420723624402541432e7f5ba149bc90db9969e29b3de98c82a4856e6fc1dbaec",
+  "tests_sha256": "342fa15b3ed48f43e695b34fedae89336cdabd3c82f1b86a3f8039bef67a3152",
+  "training_sha256": "f1434aac464d2b9f1d6bd70347981695e65c067445a497bcce17301f538dd833",
+  "selected_target": 256,
+  "machines": {
+    "telepack": 43620,
+    "lz4": 43620,
+    "zstd": 43620
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpus": 12,
+  "cpu": 0,
+  "schedule": [
+    {
+      "trace": "battery-thermal",
+      "codec": "zstd",
+      "repeat": 0
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "telepack",
+      "repeat": 0
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "zstd",
+      "repeat": 0
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "zstd",
+      "repeat": 1
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "zstd",
+      "repeat": 1
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "telepack",
+      "repeat": 1
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "telepack",
+      "repeat": 1
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "telepack",
+      "repeat": 0
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "zstd",
+      "repeat": 0
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "telepack",
+      "repeat": 2
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "lz4",
+      "repeat": 1
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "lz4",
+      "repeat": 1
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "lz4",
+      "repeat": 0
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "lz4",
+      "repeat": 2
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "zstd",
+      "repeat": 2
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "lz4",
+      "repeat": 2
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "telepack",
+      "repeat": 1
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "lz4",
+      "repeat": 2
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "zstd",
+      "repeat": 2
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "lz4",
+      "repeat": 2
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "telepack",
+      "repeat": 1
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "telepack",
+      "repeat": 0
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "telepack",
+      "repeat": 2
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "lz4",
+      "repeat": 0
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "zstd",
+      "repeat": 2
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "lz4",
+      "repeat": 1
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "telepack",
+      "repeat": 2
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "zstd",
+      "repeat": 0
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "zstd",
+      "repeat": 2
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "telepack",
+      "repeat": 0
+    },
+    {
+      "trace": "gps-odometry",
+      "codec": "telepack",
+      "repeat": 2
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "lz4",
+      "repeat": 1
+    },
+    {
+      "trace": "battery-thermal",
+      "codec": "lz4",
+      "repeat": 0
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "zstd",
+      "repeat": 1
+    },
+    {
+      "trace": "imu-high-noise",
+      "codec": "zstd",
+      "repeat": 1
+    },
+    {
+      "trace": "bursty-counters",
+      "codec": "lz4",
+      "repeat": 0
+    }
+  ],
+  "versions": {
+    "lz4": {
+      "command": [
+        ".\\build\\lz4.exe",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "*** lz4 v1.11.1 64-bit single-thread, by Yann Collet ***\n",
+      "stderr": ""
+    },
+    "zstd": {
+      "command": [
+        ".\\build\\zstd.exe",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***\n",
+      "stderr": ""
+    }
+  },
+  "state_sizes": {
+    "encoder_bytes": 37472,
+    "decoder_bytes": 37472,
+    "max_frame_bytes": 33064,
+    "cli_static_io_bytes": 197416,
+    "core_heap_allocations": 0
+  },
+  "baseline_source_sha256": {
+    "lz4-v1.11.1.zip": "820025b0c391d43a318ab49de67a5bceed017509ee6c8b91dfd1c9eb7fa814ad",
+    "zstd-v1.5.7.zip": "7897bc5d620580d9b7cd3539c44b59d78f3657d33663fe97a145e07b4ebd69a4"
+  }
+}

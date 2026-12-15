@@ -1,0 +1,111 @@
+{
+  "utc": "2026-12-14T16:36:15.611361+00:00",
+  "raw_bytes": 7995392,
+  "raw_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395",
+  "generation": {
+    "command": [
+      ".\\build\\telepack.exe",
+      "generate",
+      "0",
+      "131072",
+      "117901",
+      ".\\data\\training\\training.raw"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "generator: profile=0 rows=131072 seed=117901 row_bytes=61\n"
+  },
+  "trials": [
+    {
+      "target": 64,
+      "bytes": 2817461,
+      "sha256": "d16571e39738ba7e8062cd6d1295a05f002521be31ae946ce678549de5a39f20",
+      "encode": {
+        "command": [
+          ".\\build\\telepack.exe",
+          "encode",
+          "Tffffffddfib",
+          ".\\data\\training\\training.raw",
+          ".\\data\\training\\rows-64.tpk",
+          "64"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "telepack: rows=131072 frames=2048 row_capacity=64\n"
+      },
+      "decode": {
+        "command": [
+          ".\\build\\telepack.exe",
+          "decode",
+          ".\\data\\training\\rows-64.tpk",
+          ".\\data\\training\\rows-64.restored"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "telepack: rows=131072 frames=2048\n"
+      },
+      "roundtrip_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395"
+    },
+    {
+      "target": 128,
+      "bytes": 2668267,
+      "sha256": "cd5af6b950e79ee8679f2e603f029e85f06dbda97bc3782086a3a6025e4f6cf9",
+      "encode": {
+        "command": [
+          ".\\build\\telepack.exe",
+          "encode",
+          "Tffffffddfib",
+          ".\\data\\training\\training.raw",
+          ".\\data\\training\\rows-128.tpk",
+          "128"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "telepack: rows=131072 frames=1024 row_capacity=128\n"
+      },
+      "decode": {
+        "command": [
+          ".\\build\\telepack.exe",
+          "decode",
+          ".\\data\\training\\rows-128.tpk",
+          ".\\data\\training\\rows-128.restored"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "telepack: rows=131072 frames=1024\n"
+      },
+      "roundtrip_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395"
+    },
+    {
+      "target": 256,
+      "bytes": 2598303,
+      "sha256": "59c911b5d391d586d568e6568896eb752d97c9608988ab582571b4ab8bf6e5ac",
+      "encode": {
+        "command": [
+          ".\\build\\telepack.exe",
+          "encode",
+          "Tffffffddfib",
+          ".\\data\\training\\training.raw",
+          ".\\data\\training\\rows-256.tpk",
+          "256"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "telepack: rows=131072 frames=512 row_capacity=256\n"
+      },
+      "decode": {
+        "command": [
+          ".\\build\\telepack.exe",
+          "decode",
+          ".\\data\\training\\rows-256.tpk",
+          ".\\data\\training\\rows-256.restored"
+        ],
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "telepack: rows=131072 frames=512\n"
+      },
+      "roundtrip_sha256": "d0854f1a5ed19ecfd81c639ca2f84519f13ae4059f1d59d3afee262b7c359395"
+    }
+  ],
+  "selected_target": 256
+}

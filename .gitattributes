@@ -1,0 +1,7 @@
+# Frozen source and evidence hashes include original line endings.
+telepack-c99/** -text whitespace=cr-at-eol
+telepack-v2/** -text whitespace=cr-at-eol
+telepack-v3/** -text whitespace=cr-at-eol
+telepack-v4/** -text whitespace=cr-at-eol
+*.raw binary
+*.tpk binary

@@ -1,0 +1,49 @@
+{
+  "trace": "hapt-imu",
+  "codec": "zstd",
+  "repeat": 2,
+  "utc": "2026-12-14T20:29:57.083291+00:00",
+  "raw_bytes": 53893056,
+  "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "archive": "hapt-imu-zstd-2.zst",
+  "bytes": 13028043,
+  "sha256": "7b40786746373a173ef24eae15f701b5f2733daf1e9c6377bb598184dcf1f434",
+  "layout": {
+    "content_checksum": true
+  },
+  "encode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      "hapt-imu.raw",
+      "-o",
+      "hapt-imu-zstd-2.zst"
+    ],
+    "seconds": 62.68980449999799,
+    "peak_bytes": 100913152,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0,
+    "system_busy_percent": 35.3
+  },
+  "decode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-d",
+      "hapt-imu-zstd-2.zst",
+      "-o",
+      "hapt-imu-zstd-2.restored"
+    ],
+    "seconds": 0.2571585999976378,
+    "peak_bytes": 16330752,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0,
+    "system_busy_percent": 33.8
+  }
+}

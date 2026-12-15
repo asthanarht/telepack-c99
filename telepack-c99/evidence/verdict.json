@@ -1,0 +1,46 @@
+{
+  "per_trace": [
+    {
+      "trace": "battery-thermal",
+      "savings_vs_zstd_percent": 12.676899168223732,
+      "savings_vs_lz4_percent": 66.48422894689813,
+      "size_target": false,
+      "faster_than_both": false,
+      "speed_300": true,
+      "speed_500": false
+    },
+    {
+      "trace": "bursty-counters",
+      "savings_vs_zstd_percent": -17.823092068220593,
+      "savings_vs_lz4_percent": 36.68941477244939,
+      "size_target": false,
+      "faster_than_both": false,
+      "speed_300": true,
+      "speed_500": false
+    },
+    {
+      "trace": "gps-odometry",
+      "savings_vs_zstd_percent": 30.272302475151392,
+      "savings_vs_lz4_percent": 55.30606074759014,
+      "size_target": true,
+      "faster_than_both": false,
+      "speed_300": false,
+      "speed_500": false
+    },
+    {
+      "trace": "imu-high-noise",
+      "savings_vs_zstd_percent": 11.489026889683206,
+      "savings_vs_lz4_percent": 37.34964466885145,
+      "size_target": false,
+      "faster_than_both": false,
+      "speed_300": false,
+      "speed_500": false
+    }
+  ],
+  "total_bytes": {
+    "telepack": 64497194,
+    "lz4": 117636964,
+    "zstd": 74674839
+  },
+  "aggregate_savings_vs_zstd_percent": 13.62928281639817
+}

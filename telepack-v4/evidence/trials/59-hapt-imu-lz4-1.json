@@ -1,0 +1,44 @@
+{
+  "trace": "hapt-imu",
+  "codec": "lz4",
+  "repeat": 1,
+  "archive": "hapt-imu-lz4-1.lz4",
+  "raw_bytes": 53893056,
+  "raw_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "hapt-imu.raw",
+      "hapt-imu-lz4-1.lz4"
+    ],
+    "seconds": 0.36474569998972584,
+    "peak_bytes": 16302080,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "hapt-imu-lz4-1.lz4",
+      "hapt-imu-lz4-1.restored"
+    ],
+    "seconds": 0.21764149999944493,
+    "peak_bytes": 37978112,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T21:03:09.451310+00:00",
+  "archive_bytes": 29748842,
+  "archive_sha256": "60de4493cb265e16c8fd4b74dadfbfca170066203947702d3fcf27ba4af0bb81",
+  "restored_sha256": "57491b73c203ff7f2b606094ad13033de5c311caeed5a4d89a63b4b0851dce32",
+  "layout": {
+    "content_checksum": true
+  }
+}

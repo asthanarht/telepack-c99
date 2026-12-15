@@ -1,0 +1,44 @@
+{
+  "trace": "bursty-counters",
+  "codec": "lz4",
+  "repeat": 1,
+  "archive": "bursty-counters-lz4-1.lz4",
+  "raw_bytes": 61000000,
+  "raw_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "bursty-counters.raw",
+      "bursty-counters-lz4-1.lz4"
+    ],
+    "seconds": 0.29348860000027344,
+    "peak_bytes": 14229504,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "bursty-counters-lz4-1.lz4",
+      "bursty-counters-lz4-1.restored"
+    ],
+    "seconds": 0.22225790000811685,
+    "peak_bytes": 37122048,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T21:00:30.028497+00:00",
+  "archive_bytes": 22287570,
+  "archive_sha256": "1b2af6e77d687b1be7b24c3a5dc5f068d74a1b54b98bf82ba38bf56290fd33b8",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "layout": {
+    "content_checksum": true
+  }
+}

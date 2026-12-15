@@ -1,0 +1,47 @@
+{
+  "trace": "bursty-counters",
+  "codec": "zstd",
+  "repeat": 0,
+  "utc": "2026-12-14T19:06:37.138200+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "archive": "bursty-counters-zstd-0.zst",
+  "bytes": 11975913,
+  "sha256": "5511fe5483b84f3bbe6ab861c2b1d8cbc092e770cf7a0d44157fda253421bda7",
+  "layout": {
+    "content_checksum": true
+  },
+  "encode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      "bursty-counters.raw",
+      "-o",
+      "bursty-counters-zstd-0.zst"
+    ],
+    "seconds": 42.43234559999837,
+    "peak_bytes": 100790272,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-d",
+      "bursty-counters-zstd-0.zst",
+      "-o",
+      "bursty-counters-zstd-0.restored"
+    ],
+    "seconds": 0.19820340001024306,
+    "peak_bytes": 16420864,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  }
+}

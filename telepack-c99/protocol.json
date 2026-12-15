@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "status": "prospective protocol; freeze required before held-out generation",
+  "objective": "Falsify size and single-core speed targets without data-dependent held-out tuning.",
+  "training": {
+    "rows": 131072,
+    "seed": 117901,
+    "profile": "training-mixed",
+    "row_targets": [64, 128, 256],
+    "selection": "Smallest complete training archive. Tie: larger row target. No held-out selection.",
+    "other_choices": "Previous-value float XOR, exact zero windows, timestamp buckets 0/7/9/12/32/64, integer groups 32, raw-column escape are fixed."
+  },
+  "heldout": [
+    {"name": "imu-high-noise", "rows": 1000000, "seed": 710093, "profile": "imu"},
+    {"name": "gps-odometry", "rows": 1000000, "seed": 830477, "profile": "gps"},
+    {"name": "battery-thermal", "rows": 1000000, "seed": 940057, "profile": "thermal"},
+    {"name": "bursty-counters", "rows": 1000000, "seed": 1051061, "profile": "events"}
+  ],
+  "schema": ["U64_TS", "F32", "F32", "F32", "F32", "F32", "F32", "F64", "F64", "F32", "I64", "BOOL_PACK"],
+  "raw_record_bytes": 61,
+  "generation": "Deterministic native integer PRNG and finite integer-to-float construction; injected raw IEEE edge patterns. Independent seeds and distinct temporal regimes. No acquisition from real robots is claimed.",
+  "freeze": "Hash all implementation, generator, test, harness and specification files; compiler/binary versions; training source and archive; selected target; ordered trial schedule. Generate/evaluate held-out files only after saving freeze.json.",
+  "benchmarks": {
+    "repetitions": 3,
+    "shuffle_seed": 771621,
+    "codecs": ["telepack", "lz4-default", "zstd-19"],
+    "baseline_policy": "Native same-architecture single-thread CLIs, standard framed outputs with checksums; no Python or emulated baseline timing.",
+    "throughput": "Decimal uncompressed MB per complete process wall second; includes startup, file I/O, layout conversion, CRC and shutdown.",
+    "memory": "Maximum native-process lifetime peak working set across trials, divided by 1024 for KiB; not model-only or Python host RAM. Report sizeof states separately.",
+    "affinity": "All measurement children pinned to the same logical CPU immediately after spawn; startup before affinity is included. No frequency lock/cache flush; retain all trials.",
+    "correctness": "Physical archive byte count and SHA256; decoded complete raw SHA256 equal input and byte comparison; all repeats yield identical archives.",
+    "data_policy": "Never substitute traces, tune held-out constants, discard slow runs, or present synthetic traces as real-world validation.",
+    "goals": "At least 30% smaller than Zstd-19 and faster than both comparators in both directions; also report whether 300 and 500 MB/s thresholds are reached. Goals are not promised outcomes."
+  }
+}

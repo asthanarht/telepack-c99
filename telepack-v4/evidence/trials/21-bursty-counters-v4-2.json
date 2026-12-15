@@ -1,0 +1,79 @@
+{
+  "trace": "bursty-counters",
+  "codec": "v4",
+  "repeat": 2,
+  "archive": "bursty-counters-v4-2.tpk",
+  "raw_bytes": 61000000,
+  "raw_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      "bursty-counters.raw",
+      "bursty-counters-v4-2.tpk",
+      "256"
+    ],
+    "seconds": 0.09709809999912977,
+    "peak_bytes": 6582272,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "bursty-counters-v4-2.tpk",
+      "bursty-counters-v4-2.restored"
+    ],
+    "seconds": 0.1111079999973299,
+    "peak_bytes": 6582272,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T20:47:19.535497+00:00",
+  "archive_bytes": 8863953,
+  "archive_sha256": "bbd1c1f9381527b147e672c9412f09a5bc42fe0a0670c525caf7bc0eace9f2e4",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "layout": {
+    "rows": 1000000,
+    "frames": 3907,
+    "keyframes": 245,
+    "headers": 343868,
+    "exceptions": 1188,
+    "modes": {
+      "4": {
+        "blocks": 3907,
+        "values": 1000000,
+        "payload": 2058605
+      },
+      "5": {
+        "blocks": 13766,
+        "values": 3523712,
+        "payload": 6278049
+      },
+      "1": {
+        "blocks": 28,
+        "values": 7168,
+        "payload": 1256
+      },
+      "3": {
+        "blocks": 4907,
+        "values": 1255808,
+        "payload": 71220
+      },
+      "2": {
+        "blocks": 23088,
+        "values": 5909184,
+        "payload": 83631
+      },
+      "7": {
+        "blocks": 1188,
+        "values": 304128,
+        "payload": 27324
+      }
+    }
+  }
+}

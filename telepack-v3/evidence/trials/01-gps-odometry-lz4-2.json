@@ -1,0 +1,46 @@
+{
+  "trace": "gps-odometry",
+  "codec": "lz4",
+  "repeat": 2,
+  "utc": "2026-12-14T20:17:17.918991+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "restored_sha256": "f2f2c739cac9fb6bc61507f893334ba5fa8bc0215ed837edbcb42f1d8e62f076",
+  "archive": "gps-odometry-lz4-2.lz4",
+  "bytes": 42201279,
+  "sha256": "4735596c8df657934b7af223e3c606d8494d4f82ed96259382c7a9e6d6cce53b",
+  "layout": {
+    "content_checksum": true
+  },
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "gps-odometry.raw",
+      "gps-odometry-lz4-2.lz4"
+    ],
+    "seconds": 0.28222579999419395,
+    "peak_bytes": 15515648,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0,
+    "system_busy_percent": 14.8
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "gps-odometry-lz4-2.lz4",
+      "gps-odometry-lz4-2.restored"
+    ],
+    "seconds": 0.25313420000020415,
+    "peak_bytes": 38502400,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0,
+    "system_busy_percent": 15.4
+  }
+}

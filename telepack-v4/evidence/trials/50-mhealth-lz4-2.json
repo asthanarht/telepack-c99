@@ -1,0 +1,44 @@
+{
+  "trace": "mhealth",
+  "codec": "lz4",
+  "repeat": 2,
+  "archive": "mhealth-lz4-2.lz4",
+  "raw_bytes": 233423040,
+  "raw_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5",
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "mhealth.raw",
+      "mhealth-lz4-2.lz4"
+    ],
+    "seconds": 1.3401639999938197,
+    "peak_bytes": 15904768,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "mhealth-lz4-2.lz4",
+      "mhealth-lz4-2.restored"
+    ],
+    "seconds": 0.7688117000070633,
+    "peak_bytes": 38436864,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T21:01:37.749146+00:00",
+  "archive_bytes": 151229522,
+  "archive_sha256": "6c80f18eda5f986ca595a468e3a014da0a8103a8dcbff2640c5b8c2110327fe7",
+  "restored_sha256": "61aea2ce3a3bd577110c87a27d3752b64e8e2bb0837f425da5971c540b01b7b5",
+  "layout": {
+    "content_checksum": true
+  }
+}

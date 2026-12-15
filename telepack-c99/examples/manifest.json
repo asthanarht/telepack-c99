@@ -1,0 +1,10 @@
+{
+  "schema": "Tffffffddfib",
+  "rows": 10000,
+  "raw_bytes": 610000,
+  "archive_bytes": 198724,
+  "raw_sha256": "3b0d121e5779ac8fa7ec1c3d42e9d2019630c6ad2285bc2c78045b738121d811",
+  "archive_sha256": "27af2af004dd359d2489c5aafa1ffa45ecd506ff23a40771cf5d2cbcf62db73a",
+  "roundtrip": true,
+  "purpose": "Original deterministic fixture, not a held-out benchmark"
+}

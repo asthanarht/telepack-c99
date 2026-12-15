@@ -1,0 +1,44 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "lz4",
+  "repeat": 2,
+  "archive": "imu-high-noise-lz4-2.lz4",
+  "raw_bytes": 61000000,
+  "raw_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "encode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      "imu-high-noise.raw",
+      "imu-high-noise-lz4-2.lz4"
+    ],
+    "seconds": 0.3907011999981478,
+    "peak_bytes": 15843328,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "lz4.exe",
+      "-q",
+      "-d",
+      "imu-high-noise-lz4-2.lz4",
+      "imu-high-noise-lz4-2.restored"
+    ],
+    "seconds": 0.21116810000967234,
+    "peak_bytes": 38825984,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T21:00:34.982717+00:00",
+  "archive_bytes": 47065674,
+  "archive_sha256": "e0fe235fe0f093f2335286177be15aec50b19de8068d8d14b841a4ddd0004889",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "layout": {
+    "content_checksum": true
+  }
+}

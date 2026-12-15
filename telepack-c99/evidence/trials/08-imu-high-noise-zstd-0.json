@@ -1,0 +1,44 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "zstd",
+  "repeat": 0,
+  "utc": "2026-12-14T16:40:50.431145+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "archive_bytes": 33314301,
+  "archive_sha256": "92e79eb8de52aeb4df2bc8ecc000ece3e45a16182d5afb68a57a103c6984ab5a",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "encode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      ".\\data\\heldout\\imu-high-noise.raw",
+      "-o",
+      ".\\archives\\imu-high-noise-zstd-0.zst"
+    ],
+    "seconds": 37.139064400005736,
+    "peak_bytes": 100945920,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-d",
+      ".\\archives\\imu-high-noise-zstd-0.zst",
+      "-o",
+      ".\\archives\\imu-high-noise-zstd-0.restored"
+    ],
+    "seconds": 0.27329379999719094,
+    "peak_bytes": 16515072,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

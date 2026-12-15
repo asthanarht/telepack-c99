@@ -1,0 +1,18 @@
+{
+  "purpose": "telepack-v3 (TPK3 revision 1) five-trace regression comparison. Fresh local freeze after correcting the miss-only FIFO, not independent preregistration. No previous trials reused.",
+  "traces": ["imu-high-noise", "gps-odometry", "battery-thermal", "bursty-counters", "hapt-imu"],
+  "schemas": {"synthetic": "Tffffffddfib", "hapt-imu": "dddddd"},
+  "data_status": {
+    "synthetic": "Previously measured in Phases 2 and 3 and in the superseded draft. Not blind.",
+    "hapt-imu": "DEVELOPMENT DATA. The Phase 3 failure motivated v3. Draft search and probe choices used HAPT and training data. HAPT is checked for portability before the freeze."
+  },
+  "design_choices_frozen": "Mode 6 uses the last 16 samples per column, advancing on hits and misses, lowest slot on ties. Exhaustive slot costs, lead levels {0,8,12,16,18,20,22,24}, 32-residual probe against mode 5. Mode 6 is kept only when strictly smaller than the best of raw and mode 5. Same frame split as v2. No retuning.",
+  "row_target": 256,
+  "codecs": ["v2", "v3", "lz4", "zstd"],
+  "repeats": 3,
+  "order_seed": 913577,
+  "cpu": 0,
+  "measure": "All codecs run as fresh native ARM64 processes, pinned to CPU 0 after spawn. LZ4 level 1 and Zstd level 19 are single-threaded with content checksums. MB/s is uncompressed decimal MB divided by median total seconds for each direction, including startup, file I/O, conversion, CRC and shutdown. Peak RAM is the maximum child lifetime peak working set. Machine-wide CPU busy percent is recorded per measurement because the host is shared. No clock lock or cache flush. All repetitions are preserved.",
+  "integrity": "Full byte comparison and SHA-256 for every decoded file. Repeated archives must have identical hashes. TPK CRC and length accounting are checked independently. The v3 decoder must decode every v2 archive. Input hashes and binaries are rechecked before and after the run.",
+  "post": "After all trials: decoder-side mode-6 tag statistics (TP_STATS build) for each v3 archive, and a probe-ablation encode (TP_NO_PROBE) recording size only."
+}

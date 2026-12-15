@@ -1,0 +1,47 @@
+{
+  "trace": "imu-high-noise",
+  "codec": "zstd",
+  "repeat": 0,
+  "archive": "imu-high-noise-zstd-0.zst",
+  "raw_bytes": 61000000,
+  "raw_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "encode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      "imu-high-noise.raw",
+      "-o",
+      "imu-high-noise-zstd-0.zst"
+    ],
+    "seconds": 40.79599719999533,
+    "peak_bytes": 100925440,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "zstd.exe",
+      "-q",
+      "-d",
+      "imu-high-noise-zstd-0.zst",
+      "-o",
+      "imu-high-noise-zstd-0.restored"
+    ],
+    "seconds": 0.436779600000591,
+    "peak_bytes": 16494592,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "utc": "2026-12-14T20:41:27.671972+00:00",
+  "archive_bytes": 33314301,
+  "archive_sha256": "92e79eb8de52aeb4df2bc8ecc000ece3e45a16182d5afb68a57a103c6984ab5a",
+  "restored_sha256": "1aebb99cc7a69be0cd91abfee19ac75895aac6813710c5d62d91705912a8430f",
+  "layout": {
+    "content_checksum": true
+  }
+}

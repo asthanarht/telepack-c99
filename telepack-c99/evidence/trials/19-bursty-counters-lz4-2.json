@@ -1,0 +1,41 @@
+{
+  "trace": "bursty-counters",
+  "codec": "lz4",
+  "repeat": 2,
+  "utc": "2026-12-14T16:42:05.243108+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "archive_bytes": 22287570,
+  "archive_sha256": "1b2af6e77d687b1be7b24c3a5dc5f068d74a1b54b98bf82ba38bf56290fd33b8",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "encode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-1",
+      "--content-size",
+      ".\\data\\heldout\\bursty-counters.raw",
+      ".\\archives\\bursty-counters-lz4-2.lz4"
+    ],
+    "seconds": 0.2034496999986004,
+    "peak_bytes": 14229504,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\lz4.exe",
+      "-q",
+      "-d",
+      ".\\archives\\bursty-counters-lz4-2.lz4",
+      ".\\archives\\bursty-counters-lz4-2.restored"
+    ],
+    "seconds": 0.16346929999417625,
+    "peak_bytes": 37130240,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}

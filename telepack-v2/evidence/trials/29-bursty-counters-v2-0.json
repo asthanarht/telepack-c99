@@ -1,0 +1,151 @@
+{
+  "trace": "bursty-counters",
+  "codec": "v2",
+  "repeat": 0,
+  "utc": "2026-12-14T19:01:43.086900+00:00",
+  "raw_bytes": 61000000,
+  "raw_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "restored_sha256": "e8a20a3db1d4f3c5c2869b65a72803b248031028e8fbde2e3b03243671dc9c9f",
+  "archive": "bursty-counters-v2-0.tpk",
+  "bytes": 8886700,
+  "sha256": "e25d26531c35d62082cd6f9eb7bc00d529ba97d2294de3f40afe8dbc17af6360",
+  "layout": {
+    "rows": 1000000,
+    "data_frames": 3907,
+    "headers": 343868,
+    "channel:type:mode": {
+      "0:1:4": {
+        "blocks": 3907,
+        "bytes": 2058605
+      },
+      "1:4:5": {
+        "blocks": 992,
+        "bytes": 601037
+      },
+      "2:4:5": {
+        "blocks": 992,
+        "bytes": 601158
+      },
+      "3:4:5": {
+        "blocks": 992,
+        "bytes": 601526
+      },
+      "4:4:5": {
+        "blocks": 992,
+        "bytes": 601430
+      },
+      "5:4:5": {
+        "blocks": 992,
+        "bytes": 600759
+      },
+      "6:4:5": {
+        "blocks": 992,
+        "bytes": 601462
+      },
+      "7:3:5": {
+        "blocks": 3907,
+        "bytes": 1532550
+      },
+      "8:3:5": {
+        "blocks": 3907,
+        "bytes": 1138127
+      },
+      "9:4:1": {
+        "blocks": 245,
+        "bytes": 11035
+      },
+      "10:2:3": {
+        "blocks": 3907,
+        "bytes": 68220
+      },
+      "11:5:2": {
+        "blocks": 2907,
+        "bytes": 2907
+      },
+      "9:4:2": {
+        "blocks": 3662,
+        "bytes": 14648
+      },
+      "11:5:3": {
+        "blocks": 1000,
+        "bytes": 3000
+      },
+      "1:4:2": {
+        "blocks": 2752,
+        "bytes": 11008
+      },
+      "2:4:2": {
+        "blocks": 2752,
+        "bytes": 11008
+      },
+      "3:4:2": {
+        "blocks": 2753,
+        "bytes": 11012
+      },
+      "4:4:2": {
+        "blocks": 2754,
+        "bytes": 11016
+      },
+      "5:4:2": {
+        "blocks": 2754,
+        "bytes": 11016
+      },
+      "6:4:2": {
+        "blocks": 2754,
+        "bytes": 11016
+      },
+      "1:4:1": {
+        "blocks": 163,
+        "bytes": 6772
+      },
+      "2:4:1": {
+        "blocks": 163,
+        "bytes": 6778
+      },
+      "3:4:1": {
+        "blocks": 162,
+        "bytes": 6729
+      },
+      "4:4:1": {
+        "blocks": 161,
+        "bytes": 6681
+      },
+      "5:4:1": {
+        "blocks": 161,
+        "bytes": 6672
+      },
+      "6:4:1": {
+        "blocks": 161,
+        "bytes": 6660
+      }
+    }
+  },
+  "encode": {
+    "command": [
+      "telepack.exe",
+      "encode",
+      "Tffffffddfib",
+      "bursty-counters.raw",
+      "bursty-counters-v2-0.tpk",
+      "256"
+    ],
+    "seconds": 0.09561410000605974,
+    "peak_bytes": 6557696,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907 row_capacity=256\r\n",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      "telepack.exe",
+      "decode",
+      "bursty-counters-v2-0.tpk",
+      "bursty-counters-v2-0.restored"
+    ],
+    "seconds": 0.1008198000054108,
+    "peak_bytes": 6553600,
+    "stdout": "",
+    "stderr": "telepack: rows=1000000 frames=3907\r\n",
+    "returncode": 0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "trace": "battery-thermal",
+  "codec": "zstd",
+  "repeat": 0,
+  "utc": "2026-12-14T16:37:21.389577+00:00",
+  "input_bytes": 61000000,
+  "input_sha256": "d56837cd6c0f8ee43f7a86512519c4544218582ab3a9fef473df4563e8f1a6f9",
+  "archive_bytes": 2334522,
+  "archive_sha256": "f8c68f6bc660a40b234ec2e6c7c307e915ed058f1aed0393ab5c957c6e11fee5",
+  "restored_sha256": "d56837cd6c0f8ee43f7a86512519c4544218582ab3a9fef473df4563e8f1a6f9",
+  "encode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-19",
+      "--single-thread",
+      "--check",
+      ".\\data\\heldout\\battery-thermal.raw",
+      "-o",
+      ".\\archives\\battery-thermal-zstd-0.zst"
+    ],
+    "seconds": 38.970862000001944,
+    "peak_bytes": 100720640,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "decode": {
+    "command": [
+      ".\\build\\zstd.exe",
+      "-q",
+      "-d",
+      ".\\archives\\battery-thermal-zstd-0.zst",
+      "-o",
+      ".\\archives\\battery-thermal-zstd-0.restored"
+    ],
+    "seconds": 0.1864826999953948,
+    "peak_bytes": 16297984,
+    "stdout": "",
+    "stderr": "",
+    "returncode": 0
+  },
+  "roundtrip": true
+}
