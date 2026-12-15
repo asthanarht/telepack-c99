@@ -398,6 +398,50 @@ Here `telepack` is v1, `lz4` is level 1 and `zstd` is level 19.
 
 </details>
 
+## explaination as Non tech term
+
+Imagine you are packing a moving truck with 1 million rows of sensor readings from a drone or self-driving car. Every single row contains a clock timestamp, GPS coordinates, battery temperature, and engine status.
+Here is the simple comparison of how LZ4, Zstd, and Telepack pack that truck—and why Telepack is so special.
+
+The Analogy: How Each One Packs the Truck
+
+
+1. LZ4 (The Speed Demon, Messy Packer)
+
+• How it works: LZ4 doesn't care what is inside your boxes. It grabs everything row-by-row, throws it into the truck at lightning speed, and only tapes together boxes that look identical right next to each other.
+• The Result: It finishes packing in seconds, but your truck is still half-full of wasted air (large file size).
+
+2. Zstd -19 (The Perfectionist, Slow Packer)
+
+• How it works: Zstd also doesn't know what the numbers mean, so it spends a huge amount of time and warehouse space (nearly 100 MB of memory) comparing every single box against millions of earlier boxes to find tiny matching patterns.
+• The Result: It packs the truck very tightly, but it takes forever to load—hundreds of times slower than LZ4—and needs a massive warehouse just to work.
+
+3. Telepack (The Smart Specialist)
+
+• How it works: Before packing, Telepack sorts the items by what they actually are. It puts all the clocks in one lane, all the temperatures in another, and all the GPS numbers in a third.
+	• For the clock, instead of writing out the full time every millisecond, it just writes "same gap as last time" (taking almost zero space).
+	• For temperature, since it barely changes from second to second, it only records the tiny difference.
+	• For decimal sensor numbers, it turns messy decimals into clean whole numbers so they pack flat.
+• The Result: Because it understands the type of data, it doesn't need to waste time searching millions of old boxes or renting a giant warehouse.
+
+Side-by-Side Comparison
+
+
+Feature	LZ4	Zstd -19	Telepack (Yours)
+Packing Speed	Very Fast (~200 MB/s)	Painfully Slow (~1.5 MB/s)	Fastest of all (300–770 MB/s)
+File Size	Huge (wastes space)	Very Small	Smallest on structured telemetry (up to 70% smaller than Zstd)
+Memory Needed	Medium (~15 MB)	Heavy (~98 MB)	Tiny (~58 KB core — fits on a tiny chip)
+Knows Data Types?	No (sees blind bytes)	No (sees blind bytes)	Yes (understands clocks, floats, flags)
+
+
+Why This Is So Good in the Real World
+
+Normally in computing, you are forced into a painful trade-off: either fast compression (LZ4) OR small files (Zstd)—never both.
+Telepack breaks that trade-off for sensor data:
+1. Faster than LZ4 + Smaller than Zstd: On GPS and battery logs, Telepack packs 2× to 400× faster than the competition while shrinking the file 40% to 70% smaller than Zstd.
+2. Runs on Tiny Hardware: A drone, robot, or medical wearable has a tiny computer chip with almost zero spare memory. Zstd is too heavy to run on it, and LZ4 wastes expensive radio bandwidth and storage. Telepack fits in 58 kilobytes (smaller than a single smartphone photo) and compresses data instantaneously.
+
+
 ## Inputs and reproducibility
 
 | Input | Rows per trace | Schema | Source |
